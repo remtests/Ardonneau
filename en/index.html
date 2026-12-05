@@ -18,7 +18,6 @@
 </style>
 </head>
 <body>
-<div id="progres"></div>
 
 <header id="haut">
   <a class="marque" href="#accueil"><img src="../pictures/logo.png" alt="Graves d'Ardonneau"></a>
@@ -43,7 +42,6 @@
     <div class="hero-fond"></div>
     <h1><img src="../pictures/accueil-03.png" alt="Domaine des Graves d'Ardonneau"></h1>
     <p>One family · One passion · One terroir</p>
-    <div class="defiler"></div>
   </div>
 
   <section class="bloc" id="histoire">
@@ -99,7 +97,7 @@
 </footer>
 
 <script>
-  const entete=document.getElementById('haut'),barre=document.getElementById('progres');
+  const entete=document.getElementById('haut');
   const photos=[...document.querySelectorAll('.photo')],fond=document.querySelector('.hero-fond');
   const reduit=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
@@ -112,7 +110,6 @@
   function maj(){
     cible=scrollY;
     entete.classList.toggle('fond',cible>60);
-    barre.style.transform='scaleX('+(cible/(document.body.scrollHeight-innerHeight||1))+')';
   }
   function boucle(){
     actuel+=(cible-actuel)*EASING;

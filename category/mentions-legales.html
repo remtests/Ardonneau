@@ -21,7 +21,6 @@
 </style>
 </head>
 <body>
-<div id="progres"></div>
 
 <header id="haut">
   <a class="marque" href="../index.html"><img src="../pictures/logo.png" alt="Graves d'Ardonneau"></a>
@@ -44,7 +43,6 @@
   <div class="hero court" id="accueil">
     <div class="hero-fond"></div>
     <h1>Mentions légales</h1>
-    <div class="defiler"></div>
   </div>
 
   <section class="legal-page">
@@ -105,7 +103,7 @@
 </footer>
 
 <script>
-  const entete=document.getElementById('haut'),barre=document.getElementById('progres');
+  const entete=document.getElementById('haut');
   const photos=[...document.querySelectorAll('.photo')];
   const reduit=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
@@ -116,7 +114,6 @@
   const SENS=-1;
   function maj(){
     entete.classList.toggle('fond',scrollY>60);
-    barre.style.transform='scaleX('+(scrollY/(document.body.scrollHeight-innerHeight||1))+')';
   }
   function boucle(){
     if(!reduit){
