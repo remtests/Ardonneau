@@ -95,6 +95,7 @@
         const photo=document.createElement('div');photo.className='photo';
         const arche=document.createElement('div');arche.className='arch';
         const img=document.createElement('img');img.src=ROOT+d.image;img.alt=d.alt||'';
+        const ratio=()=>{if(img.naturalWidth)photo.style.aspectRatio=img.naturalWidth+'/'+img.naturalHeight};img.addEventListener('load',ratio);if(img.complete)ratio();
         arche.append(img);photo.append(arche);col.append(photo);etape.append(col);
       }else etape.append(p);
       frise.append(etape);

@@ -206,7 +206,7 @@ nav a[aria-current]::after {
   transition: opacity 1.6s .6s var(--fluide);
 }
 .arch { position: absolute; inset: 0; overflow: hidden; clip-path: inset(100% 0 0 0); transition: clip-path 1.6s var(--fluide); }
-.arch img { height: 135%; transform: translateY(0); will-change: transform; }
+.arch img { height: 100%; transform: none !important; }   /* le cadre épouse le ratio de l'image (aspect-ratio posé sur .photo) : plus de recadrage, donc plus de parallaxe */
 .photo.vu .arch { clip-path: inset(0); }
 .photo.vu::after { opacity: .6; }
 .texte h2 { font-family: var(--script); font-weight: 400; font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1.05; margin-bottom: 1.4rem; }
