@@ -28,7 +28,6 @@
 </style>
 </head>
 <body data-root="../../">
-<div id="progres"></div>
 
 <header id="haut">
   <a class="marque" href="../index.html"><img src="../../pictures/logo.png" alt="Graves d'Ardonneau"></a>
@@ -52,7 +51,6 @@
     <div class="hero-fond"></div>
     <h1>History</h1>
     <p>3 generations · 2 centuries</p>
-    <div class="defiler"></div>
   </div>
 
   <section class="chrono" id="frise"></section>
@@ -103,7 +101,7 @@
     frise.querySelectorAll('.rev,.photo').forEach(el=>obs.observe(el));   /* éléments créés après le chargement du JSON */
   })();
 
-  const entete=document.getElementById('haut'),barre=document.getElementById('progres'),fond=document.querySelector('.hero-fond');
+  const entete=document.getElementById('haut'),fond=document.querySelector('.hero-fond');
   const reduit=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
   const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');obs.unobserve(e.target)}}),{threshold:.2});
@@ -114,7 +112,6 @@
   function maj(){
     cible=scrollY;
     entete.classList.toggle('fond',cible>60);
-    barre.style.transform='scaleX('+(cible/(document.body.scrollHeight-innerHeight||1))+')';
   }
   function boucle(){
     actuel+=(cible-actuel)*EASING;

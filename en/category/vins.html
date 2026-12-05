@@ -42,7 +42,6 @@
 </style>
 </head>
 <body data-root="../../">
-<div id="progres"></div>
 
 <!-- ===== NAVIGATION : changez les textes et les liens (href) ici. Cette page est dans category/ : l'accueil se trouve un dossier plus haut (../index.html) ===== -->
 <header id="haut">
@@ -68,7 +67,6 @@
     <div class="hero-fond"></div>
     <h1>Wines</h1>
     <p>A great variety</p>
-    <div class="defiler"></div>
   </div>
 
   <!-- ===== TUILES : générées automatiquement à partir de la liste <script id="vins"> en bas de page ===== -->
@@ -147,7 +145,7 @@
     document.addEventListener('keydown',e=>{if(e.key==='Escape')toutFermer()});
   })();
 
-  const entete=document.getElementById('haut'),barre=document.getElementById('progres'),fond=document.querySelector('.hero-fond');
+  const entete=document.getElementById('haut'),fond=document.querySelector('.hero-fond');
   const reduit=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
   const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');obs.unobserve(e.target)}}),{threshold:.2});
@@ -158,7 +156,6 @@
   function maj(){
     cible=scrollY;
     entete.classList.toggle('fond',cible>60);
-    barre.style.transform='scaleX('+(cible/(document.body.scrollHeight-innerHeight||1))+')';
   }
   function boucle(){
     actuel+=(cible-actuel)*EASING;

@@ -13,7 +13,6 @@
 </style>
 </head>
 <body>
-<div id="progres"></div>
 
 <!-- ===== NAVIGATION : changez les textes et les liens (href) ici. Cette page est dans category/ : l'accueil se trouve un dossier plus haut (../index.html) ===== -->
 <header id="haut">
@@ -39,7 +38,6 @@
     <div class="hero-fond"></div>
     <h1>Vineyard</h1>
     <p>A generous terroir</p>
-    <div class="defiler"></div>
   </div>
 
   <!-- ===== CHIFFRES CLÉS : modifiez les nombres et les légendes ===== -->
@@ -94,7 +92,7 @@
 </footer>
 
 <script>
-  const entete=document.getElementById('haut'),barre=document.getElementById('progres');
+  const entete=document.getElementById('haut');
   const photos=[...document.querySelectorAll('.photo')];
   const reduit=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
@@ -105,7 +103,6 @@
   const SENS=-1;    /* sens du parallax des photos : 1 ou -1 */
   function maj(){
     entete.classList.toggle('fond',scrollY>60);
-    barre.style.transform='scaleX('+(scrollY/(document.body.scrollHeight-innerHeight||1))+')';
   }
   function boucle(){
     if(!reduit){
