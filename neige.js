@@ -79,6 +79,27 @@
     return { left: 0, top: 0, w: 0, hg: 0, n: 0, h: new Float32Array(0), prof: new Float32Array(0), ok: new Uint8Array(0), cap: 6, used: false, sale: false, silKey: '', silAttente: false, dirty: true, cv: null, cx: null, pl: NaN, pt: NaN, cw: 0, ch: 0 };
   }
 
+  /* LISSAGE du profil d'une image : sans cela, entre deux lettres (ou au creux d'un V, d'un A…) le profil plonge
+     de plusieurs dizaines de pixels d'une colonne à l'autre, et le tas de neige y dessine de longs « fils » verticaux.
+     1) la neige COMBLE les creux étroits : elle ne peut pas descendre plus vite que PENTE_MAX px par colonne
+        (comme de la vraie neige, qui fait un pont entre deux lettres au lieu de tomber dans l'interstice) ;
+     2) un léger flou arrondit les angles, sans jamais passer sous le haut des lettres. */
+  const PENTE_MAX = 2;   /* dénivelé maximal (px) entre deux colonnes voisines : plus petit = creux plus comblés */
+  function lisseProfil(prof) {
+    const n = prof.length;
+    for (let i = 1; i < n; i++) prof[i] = Math.min(prof[i], prof[i - 1] + PENTE_MAX);
+    for (let i = n - 2; i >= 0; i--) prof[i] = Math.min(prof[i], prof[i + 1] + PENTE_MAX);
+    const ref = Float32Array.from(prof);
+    for (let passe = 0; passe < 3; passe++) {
+      let prev = prof[0];
+      for (let i = 0; i < n; i++) {
+        const cur = prof[i], nxt = i + 1 < n ? prof[i + 1] : cur;
+        prof[i] = (prev + 2 * cur + nxt) / 4; prev = cur;
+      }
+    }
+    for (let i = 0; i < n; i++) prof[i] = Math.min(prof[i], ref[i]);   /* jamais plus bas que le comblement : la neige reste au-dessus des lettres */
+  }
+
   /* silhouette d'une image : pour chaque colonne, hauteur du premier pixel opaque (impossible si le navigateur
      bloque la lecture des pixels, par ex. en ouvrant le fichier directement : on retombe sur le rectangle) */
   function silhouette(img, n, hPx) {
@@ -98,6 +119,7 @@
       der = NaN;
       for (let i = n - 1; i >= 0; i--) { if (ok[i]) der = prof[i]; else if (isNaN(prof[i])) prof[i] = der; }
       for (let i = 0; i < n; i++) if (isNaN(prof[i])) prof[i] = 0;
+      lisseProfil(prof);
       return { prof, ok };
     } catch (e) { return null; }
   }
