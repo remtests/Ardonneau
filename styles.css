@@ -54,7 +54,7 @@ header {
 header.fond {
   background: var(--accent) !important;
   background-color: var(--accent) !important;
-  backdrop-filter: blur(14px);
+  /* pas de backdrop-filter ici : il ferait du header le repère du menu mobile (position:fixed), qui ne serait plus plein écran ni bleu une fois la page scrollée */
   padding-block: .7rem;
 }
 .marque { font-family: var(--script); font-size: 2rem; line-height: 1; }
