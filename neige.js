@@ -23,7 +23,9 @@
   const VITESSE = 1;               /* vitesse de chute : 0.7 = lent · 1.5 = rapide */
   const VENT = .15;                /* dérive horizontale moyenne */
   const ACCUMULATION = 1;          /* vitesse de formation des tas : 0.5 = lent · 2 = rapide */
-  const RAYON_SOURIS = 75;         /* zone d'action de la souris, en pixels */
+  const RAYON_SOURIS = 170;        /* zone d'action de la souris, en pixels (avant : 75) */
+  const FORCE_SOURIS = 1;          /* intensité de l'effet de la souris : 0.5 = doux · 2 = fort. La force varie linéairement
+                                      avec la distance au pointeur : maximale au centre, nulle au bord du rayon */
   /* éléments sur lesquels la neige se dépose. mode : 'texte' (chaque ligne de texte),
      'img' (image : la neige suit la silhouette), 'bloc' (rectangle). « apres » = délai en ms
      (certains éléments apparaissent en fondu au chargement). */
@@ -304,7 +306,7 @@
         const h = p.h[i]; if (h < .08) continue;
         const bx = p.left + i * BIN + BIN / 2, by = p.top + p.prof[i] - h / 2;
         const d = Math.hypot(bx - mx, by - mY); if (d > R) continue;
-        const k = 1 - d / R, rem = Math.min(h, .05 * vit * k + .02);
+        const k = (1 - d / R) * FORCE_SOURIS, rem = Math.min(h, .05 * vit * k + .02);
         p.h[i] = h - rem; p.sale = true; p.dirty = true;
         if (Math.random() < rem * 1.6) {
           const f = nouveau(bx, by);
@@ -350,7 +352,7 @@
       if (souris) {
         const dx = f.x - mx, dy = (f.y - sy) - my, d2 = dx * dx + dy * dy;
         if (d2 < R2) {
-          const dd = Math.sqrt(d2) || 1, q = 1 - dd / R;
+          const dd = Math.sqrt(d2) || 1, q = (1 - dd / R) * FORCE_SOURIS;   /* proportionnel à la proximité du pointeur */
           f.vx += (mvx * .06 * q + dx / dd * q * 1.2 * s) * dt;
           f.vy += (mvy * .06 * q + dy / dd * q * 1.2 * s) * dt;
         }
