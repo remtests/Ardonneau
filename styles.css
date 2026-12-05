@@ -141,6 +141,7 @@ nav a[aria-current]::after {
   line-height: 1;
   animation: apparait 2s .5s var(--fluide) both;
 }
+.hero h1 img { filter: drop-shadow(0 4px 6px rgba(0, 25, 60, .3)); }   /* ombre très légère sous le logo d'accueil : rend le « Domaine des » gris plus lisible */
 .hero p {
   position: relative;
   margin-top: 1.2rem;
