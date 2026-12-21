@@ -40,6 +40,11 @@
   .cadre{aspect-ratio:4/3}
   .panneau{width:100%;border-left:0}
   }
+  /* photos détourées sur fond blanc : bouteille entière, puis glissée à gauche quand le panneau s'ouvre */
+  .tuile.bouteille .cadre{background:#fff}
+  .tuile.bouteille .cadre img{object-fit:contain}
+  .tuile.bouteille.ouvert .cadre img{transform:translateX(-27%)}
+  @media (max-width:760px){.tuile.bouteille.ouvert .cadre img{transform:none}}
 </style>
 </head>
 <body data-root="../../">
@@ -116,6 +121,7 @@
       const tuile=el('article','tuile rev'),cadre=el('div','cadre');
       const img=el('img');img.src=ROOT+v.image;img.alt=v.alt||v.nom;img.loading='lazy';
       if(v.position)img.style.objectPosition=v.position+' 50%';
+      if(v.image.includes('new_bottles'))tuile.classList.add('bouteille');
       const btn=el('button','plus');btn.type='button';
       btn.setAttribute('aria-label','Information: '+v.nom);btn.setAttribute('aria-expanded','false');
       btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 4v16M4 12h16"/></svg>';

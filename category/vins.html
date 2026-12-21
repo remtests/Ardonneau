@@ -40,6 +40,11 @@
   .cadre{aspect-ratio:4/3}
   .panneau{width:100%;border-left:0}
   }
+  /* photos détourées sur fond blanc : bouteille entière, puis glissée à gauche quand le panneau s'ouvre */
+  .tuile.bouteille .cadre{background:#fff}
+  .tuile.bouteille .cadre img{object-fit:contain}
+  .tuile.bouteille.ouvert .cadre img{transform:translateX(-27%)}
+  @media (max-width:760px){.tuile.bouteille.ouvert .cadre img{transform:none}}
 </style>
 </head>
 <body>
@@ -91,423 +96,15 @@
   <p class="legal">L'abus d'alcool est dangereux pour la santé, à consommer avec modération. La vente d'alcool aux mineurs est interdite.<br>© Domaine des Graves d'Ardonneau · <a href="mentions-legales.html">Mentions légales</a></p>
 </footer>
 
-<!-- =====================================================================
-     LISTE DES VINS : pour ajouter un vin, copiez un bloc { ... } ci-dessous, collez-le à sa place
-     (ordre d'affichage = ordre de la liste) et séparez les blocs par une virgule.
-       "nom"   : le titre sous la photo      "image" et "alt" : chemin de la photo + description
-       "texte" : la phrase d'introduction du panneau
-       "infos" : les lignes du panneau, une paire ["Titre", "Valeur"] par ligne (ajoutez, retirez ou réordonnez librement)
-       "position" (facultatif) : cadrage horizontal de la photo, par exemple "40%"
-     Attention : gardez les guillemets "..." et n'écrivez pas de guillemets droits dans les textes (utilisez « » ou ').
-     ===================================================================== -->
-<script type="application/json" id="vins">
-[
-  {
-    "nom": "Bordeaux Rouge",
-    "image": "../pictures/vins-02.jpg",
-    "alt": "Étiquette AOC Bordeaux Rouge",
-    "texte": "Souple et agréablement fruité, à apprécier dès son plus jeune âge. Il accompagne viandes grillées et viandes blanches.",
-    "infos": [
-      [
-        "Appellation",
-        "Bordeaux"
-      ],
-      [
-        "Couleur",
-        "Rouge"
-      ],
-      [
-        "Encépagement",
-        "Merlot 90 %, cabernet franc 5 %, cot 5 %"
-      ],
-      [
-        "Vinification",
-        "Traditionnelle, en cuves inox"
-      ],
-      [
-        "Élevage",
-        "18 mois en cuves inox"
-      ],
-      [
-        "Service",
-        "17 °C"
-      ],
-      [
-        "Conservation",
-        "3 à 5 ans"
-      ]
-    ]
-  },
-  {
-    "nom": "Cuvée Tradition",
-    "image": "../pictures/vins-03.jpg",
-    "alt": "Étiquette Cuvée Tradition",
-    "texte": "Rond, charpenté et fruité dans ses premières années, il évolue avec le temps vers un bouquet élégant. Avec viandes rouges, viandes en sauce et fromages.",
-    "infos": [
-      [
-        "Appellation",
-        "Blaye – Côtes de Bordeaux"
-      ],
-      [
-        "Couleur",
-        "Rouge"
-      ],
-      [
-        "Encépagement",
-        "Merlot 85 %, cabernet sauvignon 15 %"
-      ],
-      [
-        "Vinification",
-        "Traditionnelle, en cuves inox"
-      ],
-      [
-        "Élevage",
-        "6 mois en cuves inox, puis 12 mois en fûts de chêne de plus de 3 ans"
-      ],
-      [
-        "Service",
-        "17 °C"
-      ],
-      [
-        "Conservation",
-        "4 à 8 ans"
-      ],
-      [
-        "Millésimes",
-        "50 cl : 2020 · 75 cl : 2022, 2023 · Magnums : 2017, 2018"
-      ]
-    ]
-  },
-  {
-    "nom": "Cuvée Prestige",
-    "image": "../pictures/vins-04.jpg",
-    "alt": "Étiquette Cuvée Prestige",
-    "texte": "À la fois rond et charpenté, au bouquet boisé puis légèrement fruité, avec quelques notes épicées. Avec viandes rouges, gibiers et fromages.",
-    "infos": [
-      [
-        "Appellation",
-        "Blaye-Côtes de Bordeaux"
-      ],
-      [
-        "Couleur",
-        "Rouge"
-      ],
-      [
-        "Encépagement",
-        "Merlot 80 %, cabernet sauvignon 10 %, malbec 10 %"
-      ],
-      [
-        "Vinification",
-        "Traditionnelle, en cuves inox"
-      ],
-      [
-        "Élevage",
-        "18 mois : 40 % en fûts de chêne neufs, 30 % d'un an, 30 % de deux ans"
-      ],
-      [
-        "Service",
-        "17 °C"
-      ],
-      [
-        "Conservation",
-        "5 à 10 ans"
-      ],
-      [
-        "Millésimes",
-        "75 cl : 2022, 2023 · Magnums : 2017, 2018, 2019"
-      ]
-    ]
-  },
-  {
-    "nom": "Excellence / Grand Vin",
-    "image": "../pictures/vins-05.jpg",
-    "alt": "Étiquettes Excellence et Grand Vin",
-    "texte": "Au bouquet fin et puissant, concentré et fruité, avec des tannins présents mais très ronds. Avec viandes rouges, gibiers et fromages.",
-    "infos": [
-      [
-        "Appellation",
-        "Blaye-Côtes de Bordeaux"
-      ],
-      [
-        "Encépagement",
-        "Merlot 65 %, cabernet sauvignon 25 %, malbec 10 %"
-      ],
-      [
-        "Vinification",
-        "Traditionnelle, en cuves inox"
-      ],
-      [
-        "Élevage",
-        "18 mois en fûts de chêne neufs"
-      ],
-      [
-        "Service",
-        "17 °C"
-      ],
-      [
-        "Conservation",
-        "6 à 15 ans"
-      ],
-      [
-        "Millésimes",
-        "75 cl : 2020 à 2022 · Magnums : 2019"
-      ]
-    ]
-  },
-  {
-    "nom": "Sauvignon",
-    "image": "../pictures/vins-06.jpg",
-    "alt": "Étiquette Sauvignon",
-    "texte": "Le Bordeaux blanc sec est la seule appellation bordelaise qui peut être élaborée avec un cépage unique : des vins d'acidité modérée, fruités et ronds.",
-    "infos": [
-      [
-        "Appellation",
-        "Bordeaux"
-      ],
-      [
-        "Couleur",
-        "Blanc"
-      ],
-      [
-        "Encépagement",
-        "Sauvignon"
-      ],
-      [
-        "Vinification",
-        "Traditionnelle, en cuves inox"
-      ],
-      [
-        "Élevage",
-        "90 % en cuves inox, 10 % en fûts de chêne"
-      ],
-      [
-        "Service",
-        "12 °C"
-      ],
-      [
-        "Conservation",
-        "2 à 3 ans"
-      ],
-      [
-        "Millésime",
-        "2025"
-      ]
-    ]
-  },
-  {
-    "nom": "Cuvée Prestige Blanc",
-    "image": "../pictures/vins-07.jpg",
-    "alt": "Étiquette Cuvée Prestige Blanc",
-    "texte": "Rond, aux notes finement boisées et aux arômes délicats d'agrumes, à boire jeune ou après quelques années de cave. Avec poissons en sauce, coquilles Saint-Jacques, huîtres chaudes, ou à l'apéritif.",
-    "infos": [
-      [
-        "Appellation",
-        "Blaye-Côtes de Bordeaux"
-      ],
-      [
-        "Encépagement",
-        "Sauvignon 90 %, colombard 10 %"
-      ],
-      [
-        "Vinification",
-        "En fûts de chêne neufs"
-      ],
-      [
-        "Élevage",
-        "8 mois en fûts de chêne neufs"
-      ],
-      [
-        "Service",
-        "12 °C"
-      ],
-      [
-        "Conservation",
-        "3 à 5 ans"
-      ],
-      [
-        "Millésime",
-        "2025"
-      ]
-    ]
-  },
-  {
-    "nom": "Moelleux",
-    "image": "../pictures/vins-08.jpg",
-    "alt": "Étiquette Moelleux",
-    "texte": "Élaboré avec des raisins surmaturés, fruité et doux, mais sans excès. Il se bonifie avec le temps.",
-    "infos": [
-      [
-        "Appellation",
-        "Bordeaux supérieur"
-      ],
-      [
-        "Couleur",
-        "Blanc moelleux"
-      ],
-      [
-        "Encépagement",
-        "Sauvignon"
-      ],
-      [
-        "Vinification",
-        "Traditionnelle, en cuves inox"
-      ],
-      [
-        "Élevage",
-        "5 mois en cuves inox"
-      ],
-      [
-        "Service",
-        "12 °C"
-      ],
-      [
-        "Conservation",
-        "Jusqu'à 10 ans"
-      ],
-      [
-        "Millésime",
-        "2024"
-      ]
-    ]
-  },
-  {
-    "nom": "Rosé",
-    "image": "../pictures/vins-09.jpg",
-    "alt": "Étiquette Rosé",
-    "texte": "Sec, fruité et rond, à consommer jeune. Il accompagne entrées, volailles, barbecues, charcuterie, paella et couscous.",
-    "infos": [
-      [
-        "Appellation",
-        "Bordeaux rosé"
-      ],
-      [
-        "Couleur",
-        "Rosé"
-      ],
-      [
-        "Encépagement",
-        "Merlot 85 %, malbec 15 %"
-      ],
-      [
-        "Vinification",
-        "Traditionnelle, en cuves inox"
-      ],
-      [
-        "Élevage",
-        "5 mois en cuves inox"
-      ],
-      [
-        "Service",
-        "12 °C"
-      ],
-      [
-        "Conservation",
-        "2 à 3 ans"
-      ],
-      [
-        "Millésime",
-        "2024"
-      ]
-    ]
-  },
-  {
-    "nom": "Méthode Traditionnelle Blanc",
-    "image": "../pictures/vins-10.jpg",
-    "alt": "Étiquette Méthode Traditionnelle Blanc",
-    "texte": "Pétillant plutôt sec, très facile à placer à l'apéritif (nature ou en kir) ou les jours de fête.",
-    "infos": [
-      [
-        "Encépagement",
-        "Sauvignon 100 %"
-      ],
-      [
-        "Vinification",
-        "Traditionnelle, en cuves inox"
-      ],
-      [
-        "Élevage",
-        "En bouteille, 9 mois minimum"
-      ],
-      [
-        "Service",
-        "12 °C"
-      ],
-      [
-        "Conservation",
-        "1 à 2 ans"
-      ]
-    ]
-  },
-  {
-    "nom": "Méthode Traditionnelle Rosé",
-    "image": "../pictures/vins-11.jpg",
-    "alt": "Étiquette Méthode Traditionnelle Rosé",
-    "texte": "Pétillant rosé fruité et festif, très apprécié à l'apéritif, mais aussi en vin de dessert.",
-    "infos": [
-      [
-        "Encépagement",
-        "Merlot 80 %, cabernet sauvignon 20 %"
-      ],
-      [
-        "Vinification",
-        "Traditionnelle, en cuves inox"
-      ],
-      [
-        "Élevage",
-        "En bouteille, 9 mois minimum"
-      ],
-      [
-        "Service",
-        "12 °C"
-      ],
-      [
-        "Conservation",
-        "1 à 2 ans"
-      ]
-    ]
-  },
-  {
-    "nom": "Crémant de Bordeaux",
-    "image": "../pictures/vins-12.jpg",
-    "alt": "Étiquette Crémant de Bordeaux",
-    "texte": "Aux bulles fines, à la fois sec et très fruité, à déguster nature. Vendangé à la main, seul le premier jus de presse est utilisé.",
-    "infos": [
-      [
-        "Encépagement",
-        "Sauvignon 100 %"
-      ],
-      [
-        "Vinification",
-        "Traditionnelle, en cuves inox"
-      ],
-      [
-        "Élevage",
-        "En bouteille, 9 mois minimum"
-      ],
-      [
-        "Service",
-        "12 °C"
-      ],
-      [
-        "Conservation",
-        "1 à 2 ans"
-      ],
-      [
-        "Disponibilité",
-        "Indisponible pour le moment"
-      ]
-    ]
-  }
-]
-</script>
-
+<!-- LISTE DES VINS : modifiez vins.json (et vins.en.json) à la racine du site. -->
 <script>
-  // construit les tuiles à partir de la liste <script id="vins">
-  (function(){
+  const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');obs.unobserve(e.target)}}),{threshold:.2});
+  // construit les tuiles à partir de vins.json
+  (async function(){
     const grille=document.getElementById('grille');
     let liste=[];
-    try{liste=JSON.parse(document.getElementById('vins').textContent)}
-    catch(err){console.error('Liste des vins invalide (virgule ou guillemet manquant ?)',err);return}
+    try{const r=await fetch('../vins.json');if(!r.ok)throw new Error(r.status);liste=await r.json()}
+    catch(err){console.error('Impossible de charger vins.json',err);grille.textContent='Contenu momentanément indisponible.';return}
     const survol=matchMedia('(hover:hover)').matches;   /* souris : le panneau s'ouvre au survol du bouton */
     const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
     const tuiles=[];
@@ -516,8 +113,9 @@
 
     liste.forEach(v=>{
       const tuile=el('article','tuile rev'),cadre=el('div','cadre');
-      const img=el('img');img.src=v.image;img.alt=v.alt||v.nom;img.loading='lazy';
+      const img=el('img');img.src='../'+v.image;img.alt=v.alt||v.nom;img.loading='lazy';
       if(v.position)img.style.objectPosition=v.position+' 50%';
+      if(v.image.includes('new_bottles'))tuile.classList.add('bouteille');
       const btn=el('button','plus');btn.type='button';
       btn.setAttribute('aria-label','Informations : '+v.nom);btn.setAttribute('aria-expanded','false');
       btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 4v16M4 12h16"/></svg>';
@@ -530,6 +128,7 @@
       cadre.append(img,btn,panneau);
       tuile.append(cadre,el('h2','titre',v.nom));
       grille.append(tuile);
+      obs.observe(tuile);   /* apparition au défilement : la tuile arrive après le chargement */
       tuiles.push(tuile);
 
       let bloque=false;   /* vrai après un clic sur la croix : le survol ne rouvre pas tant que la souris n'a pas quitté la tuile */
@@ -551,7 +150,6 @@
   const entete=document.getElementById('haut'),fond=document.querySelector('.hero-fond');
   const reduit=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-  const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');obs.unobserve(e.target)}}),{threshold:.2});
   document.querySelectorAll('.rev,.photo').forEach(el=>obs.observe(el));
 
   const EASING=.07;
