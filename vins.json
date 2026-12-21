@@ -17,7 +17,7 @@
   {
     "nom": "Cuvée Tradition",
     "image": "pictures/new_bottles_categorie-VINS/tradition.png",
-    "etiquette": 50,
+    "etiquette": [42.8, 39.5, 56.8, 61.4],
     "alt": "Étiquette Cuvée Tradition",
     "texte": "Rond, charpenté et fruité dans ses premières années, il évolue avec le temps vers un bouquet élégant. Avec viandes rouges, viandes en sauce et fromages.",
     "infos": [
@@ -34,7 +34,7 @@
   {
     "nom": "Cuvée Prestige",
     "image": "pictures/new_bottles_categorie-VINS/prestige_rouge.png",
-    "etiquette": 51,
+    "etiquette": [44, 41.6, 56.2, 60],
     "alt": "Étiquette Cuvée Prestige",
     "texte": "À la fois rond et charpenté, au bouquet boisé puis légèrement fruité, avec quelques notes épicées. Avec viandes rouges, gibiers et fromages.",
     "infos": [
@@ -51,7 +51,7 @@
   {
     "nom": "Excellence / Grand Vin",
     "image": "pictures/new_bottles_categorie-VINS/excellence.png",
-    "etiquette": 51,
+    "etiquette": [45, 42.2, 56.3, 59.6],
     "alt": "Étiquettes Excellence et Grand Vin",
     "texte": "Au bouquet fin et puissant, concentré et fruité, avec des tannins présents mais très ronds. Avec viandes rouges, gibiers et fromages.",
     "infos": [
@@ -67,7 +67,7 @@
   {
     "nom": "Sauvignon",
     "image": "pictures/new_bottles_categorie-VINS/sauvignon.png",
-    "etiquette": 51,
+    "etiquette": [43.8, 41.3, 55.6, 59.8],
     "alt": "Étiquette Sauvignon",
     "texte": "Le Bordeaux blanc sec est la seule appellation bordelaise qui peut être élaborée avec un cépage unique : des vins d'acidité modérée, fruités et ronds.",
     "infos": [
@@ -84,7 +84,7 @@
   {
     "nom": "Cuvée Prestige Blanc",
     "image": "pictures/new_bottles_categorie-VINS/prestigeblanc.png",
-    "etiquette": 52,
+    "etiquette": [42.6, 42, 56.3, 63.2],
     "alt": "Étiquette Cuvée Prestige Blanc",
     "texte": "Rond, aux notes finement boisées et aux arômes délicats d'agrumes, à boire jeune ou après quelques années de cave. Avec poissons en sauce, coquilles Saint-Jacques, huîtres chaudes, ou à l'apéritif.",
     "infos": [
@@ -100,7 +100,7 @@
   {
     "nom": "Moelleux",
     "image": "pictures/new_bottles_categorie-VINS/moelleux.png",
-    "etiquette": 52,
+    "etiquette": [43.6, 42.5, 56.3, 61.8],
     "alt": "Étiquette Moelleux",
     "texte": "Élaboré avec des raisins surmaturés, fruité et doux, mais sans excès. Il se bonifie avec le temps.",
     "infos": [
@@ -117,7 +117,7 @@
   {
     "nom": "Rosé",
     "image": "pictures/new_bottles_categorie-VINS/rose.png",
-    "etiquette": 52,
+    "etiquette": [43.1, 40.8, 56.9, 62.5],
     "alt": "Étiquette Rosé",
     "texte": "Sec, fruité et rond, à consommer jeune. Il accompagne entrées, volailles, barbecues, charcuterie, paella et couscous.",
     "infos": [
@@ -134,7 +134,7 @@
   {
     "nom": "Méthode Traditionnelle Blanc",
     "image": "pictures/new_bottles_categorie-VINS/petillant_brut_blanc_de_blancs.png",
-    "etiquette": 74,
+    "etiquette": [43.6, 65.5, 56.5, 81.9],
     "alt": "Étiquette Méthode Traditionnelle Blanc",
     "texte": "Pétillant plutôt sec, très facile à placer à l'apéritif (nature ou en kir) ou les jours de fête.",
     "infos": [
@@ -148,7 +148,7 @@
   {
     "nom": "Méthode Traditionnelle Rosé",
     "image": "pictures/new_bottles_categorie-VINS/petillant_brut_rose.png",
-    "etiquette": 74,
+    "etiquette": [43.9, 66.2, 56.7, 83.4],
     "alt": "Étiquette Méthode Traditionnelle Rosé",
     "texte": "Pétillant rosé fruité et festif, très apprécié à l'apéritif, mais aussi en vin de dessert.",
     "infos": [
@@ -176,7 +176,7 @@
   {
     "nom": "Bullissim'",
     "image": "pictures/new_bottles_categorie-VINS/bullissim.jpg",
-    "etiquette": 66,
+    "etiquette": [44.3, 53.5, 55.6, 77.8],
     "alt": "Bouteille de Bullissim', jus de raisin pétillant",
     "texte": "Quand Ardonneau pétille ! Un pur jus de raisin pétillant et artisanal, sans alcool. Il se prête aussi très bien à la préparation de cocktails sans alcool.",
     "infos": [
