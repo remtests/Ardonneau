@@ -42,11 +42,11 @@
   }
   /* photos détourées sur fond blanc : bouteille entière, puis glissée à gauche quand le panneau s'ouvre */
   .tuile.bouteille .cadre{background:#fff}
-  /* au repos : zoom sur l'étiquette (« etiquette » = sa hauteur dans la photo, en %, voir le JSON) ; au survol du + : bouteille entière */
-  .tuile.bouteille .cadre img{object-fit:contain;--f:1;transform:translate(0,calc((50 - var(--y,55)) * var(--f) * 2.6%)) scale(2.6)}
+  /* au repos : l'étiquette remplit le cadre (« etiquette » dans le JSON = [gauche, haut, droite, bas] en % de la photo) ; au survol du + : bouteille entière */
+  .tuile.bouteille .cadre img{object-fit:contain;transform:translate(var(--x),var(--y)) scale(var(--k))}
   .tuile.bouteille.ouvert .cadre img{transform:translate(-27%,0) scale(1)}
   @media (max-width:760px){
-  .tuile.bouteille .cadre img{--f:.889}
+  .tuile.bouteille .cadre img{transform:translate(var(--xm),var(--ym)) scale(var(--km))}
   .tuile.bouteille.ouvert .cadre img{transform:translate(0,0) scale(1)}
   }
 </style>
@@ -125,7 +125,11 @@
       const tuile=el('article','tuile rev'),cadre=el('div','cadre');
       const img=el('img');img.src=ROOT+v.image;img.alt=v.alt||v.nom;img.loading='lazy';
       if(v.position)img.style.objectPosition=v.position+' 50%';
-      if(v.image.includes('new_bottles')){tuile.classList.add('bouteille');if(v.etiquette)img.style.setProperty('--y',v.etiquette)}
+      if(v.image.includes('new_bottles')){tuile.classList.add('bouteille');if(v.etiquette){
+        const [g,h,d,b]=v.etiquette,dx=50-(g+d)/2,dy=50-(h+b)/2;
+        const k=.97*Math.min(100/(b-h),155.6/(d-g)),km=.97*Math.min(112.5/(b-h),100/(d-g));   /* ordinateur (21/9) et téléphone (4/3) */
+        Object.entries({'--k':k,'--x':dx*k*.643+'%','--y':dy*k+'%','--km':km,'--xm':dx*km+'%','--ym':dy*km*.889+'%'}).forEach(([n,val])=>img.style.setProperty(n,val));
+      }}
       const btn=el('button','plus');btn.type='button';
       btn.setAttribute('aria-label','Information: '+v.nom);btn.setAttribute('aria-expanded','false');
       btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 4v16M4 12h16"/></svg>';
