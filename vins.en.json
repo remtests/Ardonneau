@@ -16,7 +16,7 @@
   },
   {
     "nom": "Cuvée Tradition",
-    "image": "pictures/vins-03.jpg",
+    "image": "pictures/new_bottles_categorie-VINS/tradition.png",
     "alt": "Cuvée Tradition label",
     "texte": "Round, structured and fruity in its early years, it evolves over time towards an elegant bouquet. With red meats, meats in sauce and cheeses.",
     "infos": [
@@ -32,7 +32,7 @@
   },
   {
     "nom": "Cuvée Prestige",
-    "image": "pictures/vins-04.jpg",
+    "image": "pictures/new_bottles_categorie-VINS/prestige_rouge.png",
     "alt": "Cuvée Prestige label",
     "texte": "Both round and structured, with a woody bouquet followed by light fruit and a few spicy notes. With red meats, game and cheeses.",
     "infos": [
@@ -48,7 +48,7 @@
   },
   {
     "nom": "Excellence / Grand Vin",
-    "image": "pictures/vins-05.jpg",
+    "image": "pictures/new_bottles_categorie-VINS/excellence.png",
     "alt": "Excellence and Grand Vin labels",
     "texte": "With a fine, powerful bouquet, concentrated and fruity, with tannins that are present but very round. With red meats, game and cheeses.",
     "infos": [
@@ -63,7 +63,7 @@
   },
   {
     "nom": "Sauvignon",
-    "image": "pictures/vins-06.jpg",
+    "image": "pictures/new_bottles_categorie-VINS/sauvignon.png",
     "alt": "Sauvignon label",
     "texte": "Dry white Bordeaux is the only Bordeaux appellation that can be made from a single grape variety: wines of moderate acidity, fruity and round.",
     "infos": [
@@ -79,7 +79,7 @@
   },
   {
     "nom": "Cuvée Prestige White",
-    "image": "pictures/vins-07.jpg",
+    "image": "pictures/new_bottles_categorie-VINS/prestigeblanc.png",
     "alt": "Cuvée Prestige Blanc label",
     "texte": "Round, with delicately woody notes and fine citrus aromas, to be drunk young or after a few years in the cellar. With fish in sauce, scallops, hot oysters, or as an aperitif.",
     "infos": [
@@ -94,7 +94,7 @@
   },
   {
     "nom": "Moelleux",
-    "image": "pictures/vins-08.jpg",
+    "image": "pictures/new_bottles_categorie-VINS/moelleux.png",
     "alt": "Moelleux label",
     "texte": "Made from overripe grapes, fruity and sweet, but without excess. It improves with time.",
     "infos": [
@@ -110,7 +110,7 @@
   },
   {
     "nom": "Rosé",
-    "image": "pictures/vins-09.jpg",
+    "image": "pictures/new_bottles_categorie-VINS/rose.png",
     "alt": "Rosé label",
     "texte": "Dry, fruity and round, to be drunk young. It pairs well with starters, poultry, barbecues, charcuterie, paella and couscous.",
     "infos": [
@@ -126,7 +126,7 @@
   },
   {
     "nom": "Traditional Method White",
-    "image": "pictures/vins-10.jpg",
+    "image": "pictures/new_bottles_categorie-VINS/petillant_brut_blanc_de_blancs.png",
     "alt": "Méthode Traditionnelle Blanc label",
     "texte": "Sparkling and rather dry, very easy to enjoy as an aperitif (neat or as a kir) or on festive days.",
     "infos": [
@@ -139,7 +139,7 @@
   },
   {
     "nom": "Traditional Method Rosé",
-    "image": "pictures/vins-11.jpg",
+    "image": "pictures/new_bottles_categorie-VINS/petillant_brut_rose.png",
     "alt": "Méthode Traditionnelle Rosé label",
     "texte": "A fruity, festive sparkling rosé, very popular as an aperitif, but also as a dessert wine.",
     "infos": [
@@ -162,6 +162,26 @@
       ["Serving", "12 °C / 54 °F"],
       ["Cellaring", "1 to 2 years"],
       ["Availability", "Currently unavailable"]
+    ]
+  },
+  {
+    "nom": "Bullissim'",
+    "image": "pictures/new_bottles_categorie-VINS/bullissim.jpg",
+    "alt": "Bottle of Bullissim', sparkling grape juice",
+    "texte": "When Ardonneau sparkles! A pure, artisanal sparkling grape juice, alcohol free. It is also great for making alcohol-free cocktails.",
+    "infos": [
+      [
+        "Product",
+        "Sparkling grape juice"
+      ],
+      [
+        "Alcohol",
+        "Alcohol free"
+      ],
+      [
+        "Production",
+        "Artisanal"
+      ]
     ]
   }
 ]
