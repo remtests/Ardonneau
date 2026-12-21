@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="../pictures/logo.png">
+<title>Galerie · Domaine des Graves d'Ardonneau</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="category.css">
+<style>
+  .galerie{columns:3 320px;column-gap:1.2rem;max-width:1320px;margin:0 auto;padding:clamp(4rem,9vw,8rem) 1.5rem}
+  .galerie button{display:block;width:100%;margin:0 0 1.2rem;break-inside:avoid;overflow:hidden;cursor:zoom-in;background:rgba(245,207,74,.08)}
+  .galerie img{width:100%;height:auto;transition:transform 1.2s var(--fluide),opacity .6s var(--fluide)}
+  .galerie button:hover img,.galerie button:focus-visible img{transform:scale(1.04);opacity:.92}
+  .visionneuse{position:fixed;inset:0;z-index:40;display:grid;place-items:center;background:rgba(0,28,62,.96);opacity:0;visibility:hidden;transition:opacity .5s var(--fluide),visibility .5s var(--fluide)}
+  .visionneuse.ouverte{opacity:1;visibility:visible}
+  .visionneuse img{width:auto;height:auto;max-width:88vw;max-height:86vh;object-fit:contain}
+  .visionneuse button{position:absolute;width:48px;height:48px;display:grid;place-items:center}
+  .visionneuse svg{width:26px;height:26px;stroke:var(--texte);fill:none;stroke-width:1.2}
+  .visionneuse .x{top:1rem;right:1rem}
+  .visionneuse .g{left:.8rem;top:50%;margin-top:-24px}
+  .visionneuse .d{right:.8rem;top:50%;margin-top:-24px}
+</style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION : changez les textes et les liens (href) ici. Cette page est dans category/ : l'accueil se trouve un dossier plus haut (../index.html) ===== -->
+<header id="haut">
+  <a class="marque" href="../index.html"><img src="../pictures/logo.png" alt="Graves d'Ardonneau"></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav aria-label="Navigation principale">
+    <ul>
+      <li><a href="../index.html">ACCUEIL</a></li>
+      <li><a href="histoire.html">HISTOIRE</a></li>
+      <li><a href="vignoble.html">VIGNOBLE</a></li>
+      <li><a href="vinification.html">VINIFICATION</a></li>
+      <li><a href="vins.html">VINS</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+      <li><a href="presse.html">PRESSE</a></li>
+      <li><a href="actualites.html">ACTUALITES</a></li>
+      <li><a href="galerie.html" aria-current="page">GALERIE</a></li>
+      <li class="lang"><a href="../en/category/actualites.html" hreflang="en" lang="en" aria-label="English"><img src="../pictures/flags/gb.png" alt="English" width="30" height="20"></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="hero court" id="accueil">
+    <div class="hero-fond"></div>
+    <h1>Galerie</h1>
+  </div>
+
+  <section class="galerie" id="galerie">
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/accueil-05.jpg" width="1920" height="1318" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vignoble-01.jpg" width="1845" height="900" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/histoire-02.jpg" width="1920" height="970" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vinification-02.jpg" width="1500" height="1034" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/accueil-09.jpg" width="1600" height="1063" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vignoble-03.jpg" width="600" height="800" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vinification-04.jpg" width="2000" height="1216" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/accueil-10.jpg" width="1918" height="799" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/histoire-03.jpg" width="1920" height="1176" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vignoble-02.jpg" width="2000" height="1000" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vinification-06.jpg" width="1200" height="800" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/accueil-08.jpg" width="1181" height="662" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vinification-07.jpg" width="1500" height="1006" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vignoble-05.jpg" width="900" height="676" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/accueil-02.jpg" width="1200" height="800" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vinification-03.jpg" width="1400" height="993" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/histoire-01.jpg" width="1181" height="662" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vignoble-04.jpg" width="645" height="645" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/accueil-11.jpg" width="1181" height="662" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vinification-01.jpg" width="1920" height="970" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/accueil-12.jpg" width="1181" height="662" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/vinification-05.jpg" width="1536" height="1022" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/accueil-01.jpg" width="1200" height="800" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/accueil-07.jpg" width="2000" height="737" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/folder_2/chai_a_barriques.jpg" width="5472" height="3648" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/folder_2/chai_cuves_replace.jpg" width="5334" height="3556" alt="" loading="lazy"></button>
+    <button type="button" class="rev" aria-label="Agrandir"><img src="../pictures/folder_2/chateau%20dans%20les%20vignes.png" width="2272" height="1704" alt="" loading="lazy"></button>
+  </section>
+</main>
+
+<!-- ===== CONTACT / PIED DE PAGE ===== -->
+<footer id="contact">
+  <a class="marque" href="../index.html"><img src="../pictures/logo.png" alt="Graves d'Ardonneau"></a>
+  <div class="infos">
+    <div>
+      <h3>BOUTIQUE</h3>
+      <p>Lundi – vendredi : 8h30–12h30 / 14h30–19h<br>Samedi : 9h–12h30 / 14h30–18h<br>Fermé le dimanche</p>
+    </div>
+    <div>
+      <h3>DOMAINE</h3>
+      <p>Ardonneau, 33620 Saint-Mariens<br>05 57 68 66 98 · 06 18 79 10 24<br>contact@gravesdardonneau.com</p>
+    </div>
+  </div>
+  <p class="legal">L'abus d'alcool est dangereux pour la santé, à consommer avec modération. La vente d'alcool aux mineurs est interdite.<br>© Domaine des Graves d'Ardonneau · <a href="mentions-legales.html">Mentions légales</a></p>
+</footer>
+
+<div class="visionneuse" id="viz" aria-hidden="true">
+  <button class="x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button class="g" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+  <img alt="">
+  <button class="d" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+</div>
+
+<script>
+  const entete=document.getElementById('haut');
+  const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');obs.unobserve(e.target)}}),{threshold:.1});
+  document.querySelectorAll('.rev').forEach(el=>obs.observe(el));
+  const maj=()=>entete.classList.toggle('fond',scrollY>60);
+  addEventListener('scroll',maj,{passive:true});maj();
+
+  const burger=document.querySelector('.burger');
+  const bascule=o=>{document.body.classList.toggle('menu-ouvert',o);burger.setAttribute('aria-expanded',o)};
+  burger.addEventListener('click',()=>bascule(!document.body.classList.contains('menu-ouvert')));
+  document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>bascule(false)));
+
+  /* visionneuse */
+  const viz=document.getElementById('viz'),vimg=viz.querySelector('img');
+  const liste=[...document.querySelectorAll('.galerie img')];
+  let i=0;
+  const voir=n=>{i=(n+liste.length)%liste.length;vimg.src=liste[i].src};
+  const ouvre=n=>{voir(n);viz.classList.add('ouverte');viz.setAttribute('aria-hidden','false')};
+  const ferme=()=>{viz.classList.remove('ouverte');viz.setAttribute('aria-hidden','true')};
+  liste.forEach((im,n)=>im.parentElement.addEventListener('click',()=>ouvre(n)));
+  viz.querySelector('.x').addEventListener('click',ferme);
+  viz.querySelector('.g').addEventListener('click',()=>voir(i-1));
+  viz.querySelector('.d').addEventListener('click',()=>voir(i+1));
+  viz.addEventListener('click',e=>{if(e.target===viz)ferme()});
+  addEventListener('keydown',e=>{if(!viz.classList.contains('ouverte'))return;
+    if(e.key==='Escape')ferme();else if(e.key==='ArrowLeft')voir(i-1);else if(e.key==='ArrowRight')voir(i+1)});
+</script>
+</body>
+</html>
