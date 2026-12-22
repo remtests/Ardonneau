@@ -39,9 +39,9 @@
       <li><a href="vins.html">WINES</a></li>
       <li><a href="contact.html">CONTACT</a></li>
       <li><a href="presse.html">PRESS</a></li>
-      <li><a href="actualites.html">NEWS</a></li>
+      <li><a href="newsletter.html">NEWSLETTER</a></li>
       <li><a href="galerie.html" aria-current="page">GALLERY</a></li>
-      <li class="lang"><a href="../../category/actualites.html" hreflang="fr" lang="fr" aria-label="Français"><img src="../../pictures/flags/fr.png" alt="Français" width="30" height="20"></a></li>
+      <li class="lang"><a href="../../category/galerie.html" hreflang="fr" lang="fr" aria-label="Français"><img src="../../pictures/flags/fr.png" alt="Français" width="30" height="20"></a></li>
     </ul>
   </nav>
 </header>
@@ -53,33 +53,6 @@
   </div>
 
   <section class="galerie" id="galerie">
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/accueil-05.jpg" width="1920" height="1318" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vignoble-01.jpg" width="1845" height="900" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/histoire-02.jpg" width="1920" height="970" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vinification-02.jpg" width="1500" height="1034" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/accueil-09.jpg" width="1600" height="1063" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vignoble-03.jpg" width="600" height="800" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vinification-04.jpg" width="2000" height="1216" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/accueil-10.jpg" width="1918" height="799" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/histoire-03.jpg" width="1920" height="1176" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vignoble-02.jpg" width="2000" height="1000" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vinification-06.jpg" width="1200" height="800" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/accueil-08.jpg" width="1181" height="662" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vinification-07.jpg" width="1500" height="1006" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vignoble-05.jpg" width="900" height="676" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/accueil-02.jpg" width="1200" height="800" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vinification-03.jpg" width="1400" height="993" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/histoire-01.jpg" width="1181" height="662" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vignoble-04.jpg" width="645" height="645" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/accueil-11.jpg" width="1181" height="662" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vinification-01.jpg" width="1920" height="970" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/accueil-12.jpg" width="1181" height="662" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/vinification-05.jpg" width="1536" height="1022" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/accueil-01.jpg" width="1200" height="800" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/accueil-07.jpg" width="2000" height="737" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/folder_2/chai_a_barriques.jpg" width="5472" height="3648" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/folder_2/chai_cuves_replace.jpg" width="5334" height="3556" alt="" loading="lazy"></button>
-    <button type="button" class="rev" aria-label="Enlarge"><img src="../../pictures/folder_2/chateau%20dans%20les%20vignes.png" width="2272" height="1704" alt="" loading="lazy"></button>
   </section>
 </main>
 
@@ -109,7 +82,6 @@
 <script>
   const entete=document.getElementById('haut');
   const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');obs.unobserve(e.target)}}),{threshold:.1});
-  document.querySelectorAll('.rev').forEach(el=>obs.observe(el));
   const maj=()=>entete.classList.toggle('fond',scrollY>60);
   addEventListener('scroll',maj,{passive:true});maj();
 
@@ -118,20 +90,32 @@
   burger.addEventListener('click',()=>bascule(!document.body.classList.contains('menu-ouvert')));
   document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>bascule(false)));
 
+  /* photos : liste des chemins dans gallery.json (à la racine du dépôt) */
+  const BASE='../../';
+  const lireImages=()=>fetch(BASE+'gallery.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[]);
+
   /* visionneuse */
   const viz=document.getElementById('viz'),vimg=viz.querySelector('img');
-  const liste=[...document.querySelectorAll('.galerie img')];
-  let i=0;
+  let liste=[],i=0;
   const voir=n=>{i=(n+liste.length)%liste.length;vimg.src=liste[i].src};
   const ouvre=n=>{voir(n);viz.classList.add('ouverte');viz.setAttribute('aria-hidden','false')};
   const ferme=()=>{viz.classList.remove('ouverte');viz.setAttribute('aria-hidden','true')};
-  liste.forEach((im,n)=>im.parentElement.addEventListener('click',()=>ouvre(n)));
   viz.querySelector('.x').addEventListener('click',ferme);
   viz.querySelector('.g').addEventListener('click',()=>voir(i-1));
   viz.querySelector('.d').addEventListener('click',()=>voir(i+1));
   viz.addEventListener('click',e=>{if(e.target===viz)ferme()});
   addEventListener('keydown',e=>{if(!viz.classList.contains('ouverte'))return;
     if(e.key==='Escape')ferme();else if(e.key==='ArrowLeft')voir(i-1);else if(e.key==='ArrowRight')voir(i+1)});
+
+  lireImages().then(items=>{
+    const cont=document.getElementById('galerie');
+    items.forEach((it,n)=>{
+      const b=document.createElement('button');b.type='button';b.className='rev';b.setAttribute('aria-label','Enlarge');
+      const im=new Image();im.alt='';im.loading='lazy';
+      im.src=BASE+encodeURI(it);
+      b.appendChild(im);b.addEventListener('click',()=>ouvre(n));cont.appendChild(b);liste.push(im);obs.observe(b);
+    });
+  });
 </script>
 </body>
 </html>
