@@ -46,7 +46,6 @@
   .pop-corps li::before{content:"";position:absolute;left:0;top:1.05em;width:5px;height:5px;background:var(--texte);transform:rotate(45deg)}
   .pop-corps strong{color:var(--texte);font-weight:500}
   .pop-corps img{display:block;max-width:100%;height:auto;margin:1.2rem 0}
-  .pop-source{display:inline-block;margin-top:1.8rem;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid rgba(245,207,74,.45);padding-bottom:3px}
   @keyframes popFond{from{opacity:0}to{opacity:1}}
   @keyframes popBoite{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){.pop-fond,.pop-boite{animation:none}}
@@ -117,15 +116,13 @@
                         "# Titre"  = sous-titre      "- texte" = puce      "texte" = paragraphe      **gras** possible
      facultatif :
        "images"     : liste de captures à afficher dans la fenêtre, ex. ["pictures/presse/rvf-1.png"]
-       "source"     : adresse de l'article d'origine (bouton en bas de la fenêtre)
-       "lien"       : adresse de l'article en ligne (bouton en bas de la fenêtre, si "source" est absent)
      Gardez les guillemets "..." de la structure ; dans les textes, écrivez « » ou ' (pas de guillemets droits).
      ===================================================================== -->
 <script>
   // construit la liste à partir de presse.json et gère la fenêtre (popup) de chaque article
   (async function(){
     const ROOT=document.body.dataset.root||'../';
-    const T={plus:"Lire l’article",fermer:"Fermer",source:"Voir l’article d’origine",indispo:"Contenu momentanément indisponible."};
+    const T={plus:"Lire l’article",fermer:"Fermer",indispo:"Contenu momentanément indisponible."};
     const conteneur=document.getElementById('liste');
     let liste=[];
     try{const r=await fetch(ROOT+'presse.json');if(!r.ok)throw new Error(r.status);liste=await r.json()}
@@ -156,8 +153,6 @@
       const blocs=(a.contenu&&a.contenu.length)?a.contenu:(a.desc?[a.desc]:[]);
       rendu(blocs,corps);
       (a.images||[]).forEach(s=>{const i=el('img');i.src=ROOT+s;i.alt=a.titre;i.loading='lazy';corps.append(i)});
-      const lien=a.source||a.lien;
-      if(lien){const l=el('a','pop-source',T.source);l.href=lien;l.target='_blank';l.rel='noopener';corps.append(l)}
       boite.scrollTop=0;pop.hidden=false;document.body.classList.add('pop-ouvert');x.focus();
     };
     const fermer=()=>{if(pop.hidden)return;pop.hidden=true;document.body.classList.remove('pop-ouvert');if(ouvreur)ouvreur.focus()};
