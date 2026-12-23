@@ -369,19 +369,25 @@
     "contenu": [
       "Si de nombreuses familles de viticulteurs revendiquent une ancienneté de plusieurs décennies voire de plusieurs siècles, rares sont celles qui peuvent appuyer leurs revendications par un document. C’est le cas de Christian Rey : un acte du 15 janvier 1763 atteste de la présence de ses aïeux à Saint-Mariens."
     ],
-    "source": "https://www.gravesdardonneau.com/2020/12/18/101-bordeaux-a-decouvrir/"
+    "images": [
+      "pictures/101-bordeaux-a-decouvrir.png"
+    ]
   },
   {
     "titre": "Jacques Dupont · Le Guide des vins de Bordeaux",
     "desc": "Le domaine cité dans le guide des vins de Bordeaux de Jacques Dupont.",
     "contenu": [],
-    "source": "https://www.gravesdardonneau.com/2020/12/17/jacques-dupont-le-guide-des-vins-de-bordeaux/"
+    "images": [
+      "pictures/jacques-dupont-le-guide-des-vins-de-bordeaux.png"
+    ]
   },
   {
     "titre": "The Great Ranking of Bordeaux Wines",
     "desc": "Le domaine cité dans « The Great Ranking of Bordeaux Wines ».",
     "contenu": [],
-    "source": "https://www.gravesdardonneau.com/2020/12/15/the-great-ranking-of-bordeaux-wines/"
+    "images": [
+      "pictures/the_great_ranking_of_bordeaux_wines.png"
+    ]
   },
   {
     "titre": "De Grote Hamersma",
