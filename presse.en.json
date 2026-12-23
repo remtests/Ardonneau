@@ -369,19 +369,25 @@
     "contenu": [
       "Many winegrowing families claim a history of several decades or even centuries, but few can back it up with a document. Christian Rey can: a deed dated 15 January 1763 attests to the presence of his ancestors in Saint-Mariens."
     ],
-    "source": "https://www.gravesdardonneau.com/2020/12/18/101-bordeaux-a-decouvrir/"
+    "images": [
+      "pictures/101-bordeaux-a-decouvrir.png"
+    ]
   },
   {
     "titre": "Jacques Dupont · Guide to Bordeaux Wines",
     "desc": "The estate featured in Jacques Dupont’s guide to Bordeaux wines.",
     "contenu": [],
-    "source": "https://www.gravesdardonneau.com/2020/12/17/jacques-dupont-le-guide-des-vins-de-bordeaux/"
+    "images": [
+      "pictures/jacques-dupont-le-guide-des-vins-de-bordeaux.png"
+    ]
   },
   {
     "titre": "The Great Ranking of Bordeaux Wines",
     "desc": "The estate featured in “The Great Ranking of Bordeaux Wines”.",
     "contenu": [],
-    "source": "https://www.gravesdardonneau.com/2020/12/15/the-great-ranking-of-bordeaux-wines/"
+    "images": [
+      "pictures/the_great_ranking_of_bordeaux_wines.png"
+    ]
   },
   {
     "titre": "De Grote Hamersma",
