@@ -2,76 +2,407 @@
   {
     "titre": "Guide Hachette des Vins",
     "desc": "Regularly featured in the famous red guide: 9 “coups de cœur” (favourites) and 3 stars on three occasions. Sauvignon Blanc 2023: 2 stars.",
-    "image_link": "pictures/revues-de-presse-02.jpg"
+    "image_link": "pictures/revues-de-presse-02.jpg",
+    "contenu": [
+      "The Graves d’Ardonneau wines are regularly featured in the famous red guide: **9 “coups de cœur”, 3 stars awarded on 3 occasions,** … see our full list of results. (Excerpts from the guide are quoted in the original French.)",
+      "« Un Domaine incontournable du Blayais, en rouge comme en blanc. La Famille Rey écrit son histoire viticole depuis 1763 sur les terres du hameau d’Ardonneau. Installé en 1981 à la tête de 60 Ha, Christian Rey a été rejoint en 2005 par son fils Laurent et par sa fille Fanny en 2008. De nouveaux chais sont sortis de terre en 2017. »",
+      "# Guide Hachette 2025",
+      "**Cuvée Prestige White 2023 – 2 stars and a “coup de cœur” (favourite)**",
+      "« Un coup de cœur qui s’ajoute à un palmarès tout simplement admirable. La famille Rey signe ici un sauvignon majuscule. Élevé six mois en barriques, il ne renie pas son élevage, qui lui offre une belle présence et quelques touches toastées et briochées en harmonie avec des tonalités d’agrumes et de fruits mûrs. En bouche, on découvre un blanc très élégant, sur le versant de la finesse, qui conserve beaucoup de fraîcheur et affiche un équilibre parfait. »",
+      "**Cuvée Prestige Red 2021 – 2 stars**",
+      "« Ce superbe rouge se distingue, avec une grande aisance sur ce millésime pour le moins compliqué, ce qui rend d’autant plus appréciable le travail des vignerons. Ouvert sur des arômes de baies noires bien mûres, de réglisse et de fumée, il offre de la matière, de la puissance, de la richesse, de la concentration, du soyeux et une longue finale. Bref, c’est parfait : on applaudit. »",
+      "**Sauvignon Blanc 2023 – 2 stars**",
+      "# Guide Hachette 2024",
+      "**Rosé 2022 – une star**",
+      "« Un rosé gourmand et acidulé, avec des notes de bonbon anglais et de fruits rouges légers. Simple et efficace, il pourra accompagner un rouget ou une salade de fruits. »",
+      "**Sauvignon blanc 2022 – deux stars**",
+      "« Partiellement élevé en barriques, ce blanc offre de l’intensité, du volume, de la fraîcheur et une légère amertume finale très agréable qui ajoute à sa complexité et à son dynamisme. Idéal à table avec un poisson cuisiné au four. »",
+      "**Cuvée Prestige Red 2020 – deux stars**",
+      "« Un très joli vin qui combine puissance, amplitude, structure et fruit frais. Bien souligné par le bois, sans outrance, la bouche apparaît alerte, très équilibrée et longue. Un parfait classique de l’Appellation. »",
+      "**Cuvée Prestige White 2022 – une star**",
+      "« Avec ses notes de fruits mûrs et confits, d’agrumes et de vanille liée à l’élevage en barriques, ce blanc trouve un bel équilibre entre rondeur et fraîcheur. Velouté et long, de belle tension, il ira bien à un poisson cuisiné ou une volaille en sauce crémée. »",
+      "# Guide Hachette 2023",
+      "**Rosé 2021 – une star**",
+      "« Du fruit, de l’équilibre, une petite sucrosité aussi qui lui confère une aimable rondeur, ce rosé bien en chair et structuré ira bien sur des tempuras de crevettes ou un accord sucré-salé. »",
+      "**Moelleux 2020 – deux stars**",
+      "« Un sauvignon de type moelleux, élevé partiellement en barriques. Les notes de pâtes de fruits et d’abricot se mêlent à des arômes délicats de fleurs de sureau et trouvent un écho parfait dans une bouche riche, soyeuse et persistante. Un vin gourmand à savourer avec des crêpes Suzette ou une tarte au citron meringuée. »",
+      "**Cuvée Prestige White 2021 – “coup de cœur” (favourite) and deux stars**",
+      "« Le nez, bien ouvert, dévoile des notes de fruits exotiques et d’agrumes agrémentées d’un léger boisé. En bouche, ce pur sauvignon d’une réelle gourmandise conjugue une chair ronde, une fine fraîcheur et une longue finale aromatique aux accents toastés et fruités. Idéal sur un poisson ou des fromages. »",
+      "# Guide Hachette 2022",
+      "**Cuvée Prestige Red 2019 – deux stars**",
+      "« Profonde, tirant sur le noir, la robe de ce 2019 issu de merlot, cabernet sauvignon et malbec annonce un vin riche. Le nez, complexe et généreux, convoque le fruit bien mûr (prune, cassis, framboise) agrémenté de notes pâtissières et toastées. Sans surprise, la bouche, fraîche à l’attaque, se révèle ample, dense, puissante, charnue, structurée par des tanins bien présents mais soyeux. La version 2018 a obtenu un Coup de Cœur dans l’édition précédente. »",
+      "**Cuvée Tradition – une star**",
+      "« Au nez, des petits fruits noirs légèrement épicés. Après une attaque souple, le palais, adossé à des tanins fermes et serrés, affiche de l’amplitude, de la douceur et une chair généreuse. »",
+      "# Guide Hachette 2021",
+      "**Cuvée Prestige élevée en fût de chêne 2019 – 2 stars**",
+      "« Au nez cette belle cuvée livre des notes vanillées et beurrées, complétées à l’aération d’un fruité généreux qui rappelle le citron confit, la poire et le chèvrefeuille. Ample et pulpeuse en bouche, elle déroule une matière dense et suave aux accents épicés. La finale est encore sur l’élevage et devrait trouver sa pleine harmonie d’ici peu. À un souffle du coup de cœur. »",
+      "**Cuvée Prestige Red 2018 – “coup de cœur” (favourite) and 2 stars**",
+      "« Résultat d’une vendange mûre et bien travaillée, ce vin est une merveille de complexité avec ses parfums raffinés de mûre sauvage, de poivre Sichuan et de violette. À l’aération, quelques notes vanillées viennent agrémenter le nez d’une touche pâtissière. La bouche est large, dense, puissante et longue, magnifiquement épaulée par un élevage de grande qualité qui sert le fruit sans le masquer. »",
+      "**Domaine des Graves d’Ardonneau 2018 – 1 star**",
+      "« Très ouvert sur les fruits noirs confits, le nez livre à l’aération quelques notes exotiques de vanille et de coco. Ample et veloutée, la bouche s’entiche d’une pointe acidulée qui dynamise la finale. Un vin bien construit. »",
+      "# Guide Hachette 2020",
+      "**Sauvignon Blanc Sec 2018 – 2 stars**",
+      "« Un 2018 au nez expressif de pêche, d’abricot, de fruits exotiques et de citron, souligné de notes torréfiées. Après une attaque fraîche, il se révèle ample, harmonieux et gourmand, étayé par un boisé discret et doté d’une longueur en bouche peu commune. »",
+      "**Cuvée Prestige White 2018 – 1 star**",
+      "« Le Sauvignon Blanc s’associe au Colombard (10 %) dans cette cuvée très marquée par le bois et d’intenses notes fumées, avant l’apparition d’arômes de buis et d’agrumes à l’aération. D’attaque fraîche, la bouche gagne ensuite en souplesse, puis la finale fait cohabiter les fruits exotiques et le boisé. »",
+      "# Guide Hachette 2019",
+      "**Sauvignon Blanc 2017 – “coup de cœur” (favourite) and 3 stars**",
+      "« Le meilleur Bordeaux Blanc de la dégustation, un vin né de Sauvignon (90 %) et de Colombard vinifié pour moitié du volume en cuves inox et pour l’autre en fûts de chêne, avant un élevage sur lies fines. Grâce à quoi, ce 2017 couleur jaune d’or livre un bouquet complexe de pain grillé, de fleurs blanches et d’agrumes, relayé par une bouche ample, riche et ronde, portée par une fine acidité qui lui donne une belle allonge. »",
+      "**Cuvée Prestige White 2017 – cité**",
+      "« Une touche (10 %) de Colombard accompagne le Sauvignon dans ce vin au nez toasté et grillé (sept mois de barrique). On retrouve le bois dans une bouche fraîche en attaque et en finale, plus ronde et riche en son milieu. »",
+      "**Moelleux 2017 – 1 star**",
+      "« Sauvignon (90 %) et Colombard pour ce moelleux ravissant dans sa robe paille, au nez élégant d’épices, de fleurs blanches, de brioche et de miel. La bouche est tendre et soyeuse, avec en soutien une fine acidité qui amène l’équilibre et la longueur. »",
+      "**Bordeaux Red 2016 – 1 star**",
+      "« Une couleur noire du plus bel effet emplit le verre. Au nez, un boisé torréfié et grillé accompagne la mûre, les fruits rouges et la réglisse. Une expression aromatique qui s’invite aussi dans une bouche dense, charnue, concentrée et puissante, aux tanins solides. Bâti pour la garde. »",
+      "# Guide Hachette 2018",
+      "**Cuvée Prestige White 2016 – 1 star**",
+      "« Une touche de Colombard (10 %) est associée au Sauvignon dans cette cuvée régulièrement en vue dans ces pages, et souvent en bonne place. Le 2016 s’ouvre sur des parfums toastés et floraux de bon augure. On retrouve le boisé, accompagné de fruits exotiques mûrs, dans une bouche riche, ample et suave, étirée dans une longue finale. Un blanc puissant et structuré. »",
+      "**Cuvée Prestige Red 2015 – listed**",
+      "# Guide Hachette 2017",
+      "**Sauvignon Blanc 2015 – 1 star**",
+      "« On connaît le talent des Rey en matière de vin blanc (plusieurs coups de cœur dans cette couleur, en Bordeaux Sec et en Blaye-Côtes de Bordeaux) ; ils le démontrent une fois de plus avec ce 2015 né de sauvignon et de Colombard (10 %). Un vin très intense à l’olfaction, sur le grillé de la barrique, les fleurs blanches, les fruits très mûrs et la cire d’abeille. Une intensité aromatique et un caractère surmûri que l’on retrouve dans une bouche ample, suave et longue, traversée par une vivacité mesurée mais bienvenue. »",
+      "**Cuvée Prestige White 2015 – 1 star**",
+      "« Né de Sauvignon (90 %) et de Colombard, cette cuvée a séjourné sept mois en fût et cela se remarque dès le premier nez, intensément boisé (cèdre, vanille) sans pour autant étouffer le fruit (litchi, pêche, abricot). Un boisé qui imprime aussi sa marque en bouche, où l’on découvre un vin dense, séveux, suave et long, vivifié par une belle fraîcheur en finale. À attendre un peu pour que le merrain se fonde, mais de belles promesses. »",
+      "Commentaires Guide Hachette 2017, « les bons plans à moins de 15 € » :",
+      "**Cuvée Prestige Red 2014 – 1 star**",
+      "« Un boisé discret accompagne les fruits mûrs au nez comme en bouche dans ce vin apprécié pour son aimable rondeur, sa structure souple et fondue, et son équilibre. »",
+      "# Guide Hachette 2016",
+      "**Sauvignon Blanc 2014 – “coup de cœur” (favourite) and 2 stars**",
+      "« Si la Famille Rey collectionne les Coups de Cœur en Blaye Côtes de Bordeaux, elle s’illustre aussi en « simple » AOC régional avec ce bordeaux issu du traditionnel Sauvignon (90 %), complété par le moins fréquent Colombard, qui rappelle que les Charentes ne sont pas loin. Un coup de cœur qui fait écho à celui, récent, obtenu sur le millésime 2011. Miel, vanille, pain grillé, c’est un nez dominé avec justesse par l’élevage en barrique qui ouvre la dégustation. Ce même boisé intense mais fin accompagne un palais ample, rond, suave et gras, stimulé par une fine vivacité qui allonge la finale. Un vin de gastronomie où le mot élevage prend aussi le sens d’élévation. »",
+      "**Cuvée Prestige White 2014 – 1 star**",
+      "« Le Sauvignon (90 %) et une touche de Colombard composent ce blanc toasté et fruité à l’olfaction, souple et frais en attaque, volumineux, dense et intense dans son développement, bien épaulé par un merrain racé. »",
+      "**Moelleux 2014 – 1 star**",
+      "« L’oiseau rare de cette sélection, un Bordeaux Supérieur blanc, donc moelleux (90 % Sauvignon et 10 % Colombard ici). Il s’annonce par une robe jaune clair aux reflets paillés et par un nez fermé de prime abord, plus ouvert à l’aération sur des notes de mandarines, de miel et d’épices (poivre, cumin). En bouche, il se montre bien équilibré entre la fraîcheur fruitée (pêche, litchi) de l’attaque et un développement tendre et rond, le tout accompagné par des senteurs vanillées. »",
+      "**Cuvée Tradition Red 2012 – 2 stars**",
+      "« Au nez, un boisé élégant, aux accents vanillés et torréfiés, s’intègre parfaitement à un fruité mûr dominé par le cassis. En bouche, le vin se révèle ample, gras, suave et long, porté par des tanins fins et soyeux. Un ensemble très harmonieux et gourmand à souhait. »",
+      "# Guide Hachette 2015",
+      "**Cuvée Prestige Red 2012 – 2 stars**",
+      "« Une fois encore au rendez-vous et tout près d’un nouveau coup de cœur, dans les deux couleurs. Honneur au rouge avec un vin sombre et dense, au nez intense et bien balancé entre fruits mûrs, toasté et vanillé. Un bon merrain que l’on retrouve, épaulé par des tanins solides mais sans dureté, en soutien d’une bouche ample, riche, concentrée, charnue. »",
+      "**Cuvée Prestige White 2013 – 2 stars**",
+      "« Le Sauvignon et un soupçon (10 %) de Colombard sont à l’origine d’un blanc richement doté, beurré, toasté et fruité au nez, volumineux, gras et bien en chair au palais. »",
+      "# Guide Hachette 2014",
+      "**Cuvée Prestige Red 2011 – “coup de cœur” (favourite) and 2 stars**",
+      "« Le Blanc était à l’honneur dans l’édition précédente et décrochait un coup de cœur qui faisait écho à celui obtenu par la Cuvée Prestige 2009. Vous l’aurez compris, ce domaine est une valeur sûre de l’appellation. À sa tête depuis 1981, Christian Rey, accompagné aujourd’hui par ses enfants, Laurent et Fanny, perpétue une tradition vigneronne débutée au XVIIIe s. sur ses terres du hameau d’Ardonneau. Ce 2011 assemble 70 % de merlot, 25 % de cabernet-sauvignon et 5 % de malbec. La robe est sombre et profonde. L’annonce d’un bouquet puissamment boisé – un boisé élégant et chaleureux, aux accents torréfiés. Si le fruit peine à exister, il se révèle plus nettement en bouche, même si l’élevage imprime là aussi sa marque. Mais la matière est bien en place, riche et dense, épaulée par des tanins gras et fondus, à même d’absorber cet élevage luxueux. Ce vin plein de promesses accompagnera un mets de caractère dans deux à trois ans. »",
+      "**Cuvée Prestige White 2012 – 2 stars**",
+      "« Cette cuvée expressive et complexe (agrumes, fruits jaunes, fleurs blanches, boisé), souple, soyeuse et fraîche en bouche, longuement épicée et fruitée en finale, obtient elle aussi deux étoiles. »",
+      "**Sauvignon Blanc 2012 – listed**",
+      "« Également présente en Blaye Côtes de Bordeaux, où elle signe de beaux vins régulièrement distingués, cette propriété familiale s’illustre aussi en bordeaux sec (coup de cœur l’an dernier pour son 2011). Ce 2012, issu de Sauvignon (90 %) et de Colombard, dévoile des parfums bien mariés de boisé et d’agrumes. On retrouve cette harmonie dans une bouche vive en attaque, plus ronde et douce dans son développement. Un vin onctueux et souple, à déguster sur une viande blanche. »",
+      "# Guide Hachette 2013",
+      "**Sauvignon Blanc 2011 – “coup de cœur” (favourite) and 2 stars**",
+      "« Cette exploitation familiale cultive la vigne depuis 1763 et met tout en œuvre pour élaborer des vins de haut niveau en maîtrisant les pratiques traditionnelles et les techniques modernes au chai. Le résultat est là : une robe étincelante, jaune d’or à reflets verts, un bouquet complexe de fleurs blanches, de fruits exotiques, agrémenté de notes boisées discrètes mais agréables, souvenir d’un séjour en fûts de huit mois. La bouche n’est pas en reste, ample, riche, bien structurée, avec un équilibre remarquable entre le fruit et le bois. Une superbe fraîcheur acidulée aiguise les papilles en finale. Ce Bordeaux long et harmonieux est prêt à boire sur un gratin de langoustines. »",
+      "**Cuvée Prestige 2011 – “coup de cœur” (favourite) and 2 stars**",
+      "« La famille Rey écrit son histoire viticole depuis 1763 sur les terres du petit village d’Ardonneau. La vente en bouteilles date, elle, de 1981, année de l’installation de Christian, rejoint par son fils en 2005 puis par sa fille Fanny en 2008. Une histoire qui s’écrit aussi dans les pages du Guide, à coup d’étoiles et de quelques coups de cœur, dont le dernier en date pour cette même cuvée, version 2009. Le 2011, sauvignon à 90 % et Colombard, jaune pâle à reflets dorés, offre un bouquet complexe et délicat de fleurs blanches, d’écorce d’orange, de coing et de vanille. Le palais se révèle rond, gras, ample et long, avec une juste vivacité en soutien. Un vin généreux et gourmand, que l’on verrait bien sur des ris de veau à la crème ou sur une cassolette de poisson. »",
+      "# Guide Hachette 2012",
+      "**Cuvée Prestige White 2010 – 1 star**",
+      "« Les ancêtres des Rey cultivaient déjà la vigne au même endroit. La famille Rey se lance dans la vente directe en bouteilles. Il faut un nom au domaine : ce sera, tout simplement, les Graves (les sols sont ici argilo-graveleux ou argilo-sableux) d’Ardonneau (le hameau où la lignée est enracinée). Christian Rey, depuis trente ans, et ses enfants Laurent et Fanny, arrivée il y a quelques années, perpétuent cette tradition séculaire grâce à une parfaite connaissance des technologies modernes. Coup de cœur dans le millésime précédent, leur blanc de prestige, assemblage de sauvignon et d’un soupçon de Colombard, reste d’une belle tenue. Ce 2010 or pâle, richement parfumé, mêle fruits exotiques, fleurs printanières, agrumes et vanille. Souple en attaque, il développe une matière onctueuse, tendre et gourmande, empreinte d’arômes de fruits et d’un discret boisé. On pourra l’apprécier pour lui-même, à l’apéritif. »",
+      "**Cuvée Prestige Red 2009 – listed**",
+      "« Elle est à attendre deux à trois ans. Elle apparaît puissante, riche, bien structurée et… boisée. »",
+      "# Guide Hachette 2011",
+      "**Cuvée Prestige White 2009 – “coup de cœur” (favourite) and 2 stars**",
+      "« Depuis 1981, Christian Rey et ses enfants, Laurent en 2005 et Fanny en 2008, continuent d’écrire une histoire familiale et vigneronne qui remonte à 1763 ; une histoire qu’ils inscrivent, et ce n’est pas un poncif, entre tradition (élevage en fûts de chêne) et modernité (utilisation du tri densimétrique par exemple). L’histoire du Guide, elle, retiendra ce domaine comme l’un des plus réguliers de l’appellation, nombre d’étoiles ayant récompensé sa cuvée Prestige, le plus souvent en rouge. Une fois n’est pas coutume, c’est le blanc (sauvignon et un soupçon de Colombard) qui se distingue ici, et de quelle manière ! Ce vin est remarquable du début à la fin de la dégustation : de la robe, limpide et ornée de beaux reflets dorés, à la bouche riche, suave et longue, renforcée par des notes d’élevage bien fondues dans le fruit et rehaussée d’épices, en passant par un nez intense de fleurs blanches, d’agrumes, de pêche, de fruits exotiques, au boisé subtil. Armé pour la garde, il s’appréciera plus sûrement d’ici un à trois ans sur une tourte au saumon ou des coquilles Saint-Jacques. »",
+      "**Cuvée Prestige 2008 – 1 star**",
+      "« Elle obtient une étoile pour sa matière ample et harmonieuse soutenue par des tanins soyeux. Mais encore sous l’emprise du merrain, elle patientera deux ou trois ans en cave. »",
+      "# Guide Hachette 2009",
+      "**Cuvée Prestige 2006 – 2 stars**",
+      "« La visite du musée, des anciens outils de la vigne, du vin et de la tonnellerie peut se poursuivre par une dégustation dans la salle aménagée dans la tour qui domine les majestueux bâtiments en pierre de taille. Assemblage de merlot (80 %) et de Cabernet-Sauvignon, plantés sur graves argileuses, ce vin, rouge foncé, très dense, mêle au nez les fruits rouges cuits à un boisé grillé maîtrisé. Cette harmonie continue en bouche : de la sucrosité en attaque, du volume, des épices fines, des tanins lisses et longs. Un vin bien construit, respectueux du fruit. »",
+      "**Cuvée Prestige White 2007 – 2 stars**",
+      "« Issue de sauvignon (90 %) et Colombard, elle obtient également deux étoiles. »",
+      "« Notre Domaine est présent chaque année dans le Guide Hachette depuis plus de 20 ans. »"
+    ]
   },
   {
     "titre": "Wine Enthusiast",
     "desc": "90 points · Best Buy. Sauvignon Blanc 2023, white Bordeaux, $16.",
-    "image_link": "pictures/revues-de-presse-03.png"
+    "image_link": "pictures/revues-de-presse-03.png",
+    "contenu": [
+      "**90 · Best Buy**",
+      "Domaine des Graves d’Ardonneau 2023 Sauvignon, Sauvignon Blanc, Bordeaux Blanc, $16."
+    ]
   },
   {
     "titre": "Le Point special issue",
     "desc": "Listed in the “Selection of 2020 vintages ready for delivery” category.",
-    "image_link": "pictures/revues-de-presse-04.jpg"
+    "image_link": "pictures/revues-de-presse-04.jpg",
+    "contenu": [
+      "**Domaine des Graves d’Ardonneau is listed in the Le Point special issue, in the category “Selection of 2020 vintages ready for delivery”.**",
+      "14.5 – Prestige. Floral nose, morello cherry, hawthorn, refined palate, freshness, supple, melted tannins. (Le Point)"
+    ]
   },
   {
     "titre": "Concours de Bordeaux",
     "desc": "2024: Gold Medals for the Cuvée Prestige Blanc 2023 and the Sauvignon Blanc 2023, Silver Medal for the Cuvée Prestige Rouge 2023.",
-    "image_link": "pictures/revues-de-presse-05.jpg"
+    "image_link": "pictures/revues-de-presse-05.jpg",
+    "contenu": [
+      "# Concours de Bordeaux 2024",
+      "- Gold Medals: Cuvée Prestige White 2023 and Sauvignon blanc 2023",
+      "- Silver Medal: Cuvée Prestige Red 2023",
+      "# Concours de Bordeaux 2023",
+      "- Gold Medals: Cuvée Prestige Red 2021 and Sauvignon blanc 2021",
+      "# Concours de Bordeaux 2022",
+      "- Silver Medals: Cuvée Prestige Red 2020, Cuvée Prestige White 2021 and Sauvignon blanc 2021",
+      "- Bronze Medal: Cuvée Tradition 2020",
+      "# Concours de Bordeaux 2021",
+      "- Gold Medal: Vintage 2020, Dry White Bordeaux",
+      "- Silver Medals: Vintage 2020, Bordeaux Rosé ; Vintage 2019, Cuvée Tradition Blaye Côtes de Bordeaux",
+      "# Concours de Bordeaux 2020",
+      "- Silver Medal: Vintage 2019, Dry White Bordeaux",
+      "# Concours de Bordeaux 2019",
+      "- Silver Medals: Vintage 2018, Dry White Bordeaux ; Vintage 2018, Cuvée Prestige White Blaye Côtes de Bordeaux",
+      "# Concours de Bordeaux 2018",
+      "- Silver Medals: Vintage 2017, Cuvée Prestige White Blaye Côtes de Bordeaux ; Vintage 2016, Cuvée Prestige Red Blaye Côtes de Bordeaux",
+      "- Bronze Medal: Vintage 2017, Dry White Bordeaux",
+      "# Concours de Bordeaux 2016",
+      "- Gold Medals: Vintage 2014, Cuvée Tradition Blaye Côtes de Bordeaux Red ; Vintage 2015, Cuvée Prestige Blaye Côtes de Bordeaux White",
+      "- Silver Medal: Vintage 2015, Cuvée Prestige Red Blaye Côtes de Bordeaux",
+      "# Concours de Bordeaux 2015",
+      "- Gold Medal: Vintage 2014, Cuvée Tradition Blaye Côtes de Bordeaux White",
+      "- Bronze Medal: Vintage 2014, Dry White Bordeaux",
+      "# Concours de Bordeaux 2014",
+      "- Gold Medal: Vintage 2013, Dry White Bordeaux",
+      "- Silver Medal: Vintage 2012, Cuvée Tradition Red Blaye Côtes de Bordeaux",
+      "# Concours de Bordeaux 2013",
+      "- Gold Medal: Vintage 2012, Dry White Bordeaux",
+      "- Bronze Medal: Vintage 2012, Cuvée Prestige Red Blaye Côtes de Bordeaux",
+      "# Concours de Bordeaux 2012",
+      "- Silver Medals: Vintage 2011, Dry White Bordeaux ; Vintage 2011, Cuvée Tradition Red Blaye Côtes de Bordeaux",
+      "- Médailles d’Or : Millésime 2010, Cuvée Prestige Blaye Côtes de Bordeaux Rouge ; Millésime 2011, Cuvée Prestige Blaye Côtes de Bordeaux Blanc ; Millésime 2011, Cuvée Prestige Blaye Côtes de Bordeaux Rouge"
+    ]
   },
   {
     "titre": "Challenge International du Vin",
     "desc": "Red: Cuvée Tradition 2022 and Cuvée Prestige 2022, Gold Medals. Rosé 2022: Gold Medal.",
-    "image_link": "pictures/revues-de-presse-06.jpg"
+    "image_link": "pictures/revues-de-presse-06.jpg",
+    "contenu": [
+      "# Red",
+      "- Blaye Côtes de Bordeaux AOC Red 2022, Cuvée Tradition: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2022, Cuvée Prestige: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2021, Cuvée Prestige: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2020, Cuvée Prestige: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2020, Cuvée Tradition: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2019, Cuvée Prestige: Silver Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2018, Cuvée Prestige: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2018, Cuvée Tradition: Bronze Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2017, Cuvée Tradition: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2015, Cuvée Prestige: Silver Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2014, Cuvée Tradition: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2014, Cuvée Prestige: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2012, Cuvée Tradition: Bronze Medal",
+      "- Blaye Côtes de Bordeaux AOC Red 2011, Cuvée Tradition: Gold Medal",
+      "# Cuvée Prestige White",
+      "- Blaye Côtes de Bordeaux AOC White 2021, Cuvée Prestige: Silver Medal",
+      "- Blaye Côtes de Bordeaux AOC White 2018, Cuvée Prestige: Silver Medal",
+      "- Blaye Côtes de Bordeaux AOC White 2017, Cuvée Prestige: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC White 2016, Cuvée Prestige: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC White 2015, Cuvée Prestige: Gold Medal",
+      "- Blaye Côtes de Bordeaux AOC White 2014, Cuvée Prestige: Gold Medal",
+      "# Bordeaux Rosé",
+      "- Bordeaux AOC Rosé 2022: Gold Medal",
+      "- Bordeaux AOC Rosé 2021: Silver Medal",
+      "- Bordeaux AOC Rosé 2020: Gold Medal",
+      "# Sauvignon Blanc",
+      "- Bordeaux AOC Sauvignon blanc sec 2023 : Médaille d’Or et Prix Spécial « Bordeaux Blanc »",
+      "- Bordeaux AOC Sauvignon blanc sec 2022: Gold Medal",
+      "- Bordeaux AOC Sauvignon blanc sec 2021: Silver Medal",
+      "- Bordeaux AOC Sauvignon blanc sec 2020: Gold Medal",
+      "- Bordeaux AOC Sauvignon blanc sec 2019: Gold Medal",
+      "- Bordeaux AOC Sauvignon blanc sec 2017: Silver Medal",
+      "- Bordeaux AOC Sauvignon blanc sec 2015: Silver Medal",
+      "- Bordeaux AOC Sauvignon blanc sec 2014: Silver Medal"
+    ]
   },
   {
     "titre": "Concours de Lyon",
     "desc": "2024 results: Gold Medal for the Sauvignon Blanc 2023, Silver Medal for the Rosé 2023.",
-    "image_link": "pictures/revues-de-presse-07.jpg"
+    "image_link": "pictures/revues-de-presse-07.jpg",
+    "contenu": [
+      "# Results 2024",
+      "- Gold Medal: Sauvignon Blanc 2023",
+      "- Silver Medal: Rosé 2023",
+      "# Results 2023",
+      "- Gold Medal: Cuvée Prestige White 2022 and Rosé 2022",
+      "- Silver Medal: Cuvée Prestige 2021",
+      "# Results 2022",
+      "- Gold Medal: Cuvée Prestige White 2021",
+      "- Silver Medal: Cuvée Tradition 2020"
+    ]
   },
   {
     "titre": "Challenge des Terroirs",
     "desc": "2024 results: Gold Medals for the Rosé 2023, the Cuvée Tradition 2022 and the Cuvée Prestige 2022, Silver Medal for the Cuvée Prestige Blanc 2023.",
-    "image_link": "pictures/revues-de-presse-08.jpg"
+    "image_link": "pictures/revues-de-presse-08.jpg",
+    "contenu": [
+      "# Results 2024",
+      "- Silver Medal: Cuvée Prestige White 2023",
+      "- Gold Medals: Rosé 2023, Cuvée Tradition 2022 and Cuvée Prestige 2022",
+      "- Lauréats 2024 dans la catégorie « Blaye-Côtes de Bordeaux »"
+    ]
   },
   {
     "titre": "Concours de Bruxelles",
     "desc": "2023 results: Silver Medal for the Rosé 2022.",
-    "image_link": "pictures/revues-de-presse-09.jpg"
+    "image_link": "pictures/revues-de-presse-09.jpg",
+    "contenu": [
+      "# Results 2023",
+      "- Silver Medal: Rosé 2022"
+    ]
   },
   {
     "titre": "La Revue du Vin de France",
     "desc": "16/20 for the Cuvée Prestige 2012 (RVF 2016) and 16/20 for the Cuvée Prestige 2011 (RVF 2015), Blaye Côtes de Bordeaux.",
-    "image_link": "pictures/revues-de-presse-10.png"
+    "image_link": "pictures/revues-de-presse-10.png",
+    "contenu": [
+      "- 16/20: Cuvée Prestige 2012, Blaye Côtes de Bordeaux (RVF 2016)",
+      "- 16/20: Cuvée Prestige 2011, Blaye Côtes de Bordeaux (RVF 2015)"
+    ],
+    "source": "https://www.gravesdardonneau.com/2021/01/05/la-revue-des-vins-de-france/"
   },
   {
     "titre": "Le Monde",
     "desc": "14/20 for the Cuvée Prestige: pleasant and unpretentious, delicately spiced and fruity, with a light touch.",
-    "image_link": "pictures/revues-de-presse-11.jpg"
+    "image_link": "pictures/revues-de-presse-11.jpg",
+    "contenu": [
+      "**14/20 – Domaine des Graves d’Ardonneau, Cuvée Prestige:** pleasant and unpretentious, delicately spiced and fruity, with a light touch. Good value for money."
+    ]
   },
   {
     "titre": "Guide Dussert-Gerber",
     "desc": "3 hearts, “Satisfecits” section: the great satisfactions of recent vintages.",
-    "image_link": "pictures/revues-de-presse-12.webp"
+    "image_link": "pictures/revues-de-presse-12.webp",
+    "contenu": [
+      "**❤️❤️❤️ Satisfecits**",
+      "« Les grandes satisfactions de ces derniers millésimes et/ou ceux dont les vins m’ont particulièrement séduit cette année, qui se distinguent vraiment dans les dégustations et dont le talent se confirme. Ils peuvent prétendre au Prix d’Excellence. C’est déjà, en soi, une belle garantie qualitative d’être dans cette catégorie. »",
+      "# Guide Dussert-Gerber 2023 ❤️❤️❤️",
+      "- **Cuvée Prestige 2020 :** « […] un vin qui allie une finesse tannique à une rondeur en bouche persistante, avec des notes de fraises des bois surmûries, d’une belle finale au boisé fondu. »",
+      "- **Cuvée Tradition 2020 :** « […] d’une belle harmonie en bouche, aux arômes de griotte, très équilibré. »",
+      "- **Cuvée Prestige Blanc 2021 :** « […] très aromatique, tout en fraîcheur et rondeur, un vin de robe jaune clair, aux senteurs de fleurs blanches. »",
+      "- **Sauvignon Blanc 2021 :** « […] franc et floral, de bouche séduisante et vive. »",
+      "- **Rosé 2021 :** « Ce joli bordeaux rosé, tout en fruit, aux notes de framboise et de rose. »",
+      "# Guide Dussert-Gerber 2022 ❤️❤️❤️",
+      "- **Cuvée Prestige 2019 :** « […] d’un joli pourpre foncé, avec des arômes prononcés de musc, de fraise macérée et de sous-bois, un vin de bouche dense, aux tanins amples, bien typé. »",
+      "- **Cuvée Tradition 2019 :** « […] excellent, de robe rubis intense, au nez où dominent la groseille et les épices, il est tout en complexité aromatique, un vin qui allie richesse et harmonie au palais. »",
+      "- **Cuvée Prestige Blanc 2019 :** « […] beaucoup d’arômes, il est en bouche finement floral comme il se doit. »",
+      "- **Sauvignon Blanc 2019 :** « […] aux nuances de genêt et de pêche fraîche, de bouche raffinée, toujours très séduisant. »",
+      "# Guide Dussert-Gerber 2021 ❤️❤️❤️",
+      "« Agréable **Blaye Côtes de Bordeaux Cuvée Prestige 2018**, 75 % Merlot, 25 % Cabernet Sauvignon, élevage 18 mois en fûts de chêne, au nez de petits fruits cuits, qui allie puissance, typicité et souplesse, de robe grenat soutenu, très aromatique en bouche, aux tanins très équilibrés, classique et prometteur. Remarquable **Blaye Côtes de Bordeaux blanc Cuvée Prestige 2019**, 90 % Sauvignon et 10 % Colombard. »",
+      "# Guide Dussert-Gerber 2020 ❤️❤️❤️",
+      "« Nous avons retenu ce **Blaye Côtes de Bordeaux Cuvée Prestige 2017**, 70 % Merlot, 15 % Cabernet Sauvignon et 15 % Malbec, élevé 12 mois en fûts de chêne, alliant rondeur et charpente, de bouche concentrée aux arômes de griotte confite et de sous-bois, avec des tanins ronds. Le **Blaye Côtes de Bordeaux blanc Cuvée Prestige 2018**, 90 % Sauvignon et 10 % Colombard ; élevage 6 mois sur lies en fûts avec bâtonnage régulier, a des reflets verts, aux notes de noisette fraîche, d’une jolie finesse, avec cette pointe de fraîcheur et de fruité, il est vraiment réussi.",
+      "Bien séduisant également, le **Blaye Côtes de Bordeaux rouge Cuvée Tradition 2017**, 70 % Merlot, 15 % Cabernet Sauvignon et 15 % Malbec, élevage 12 mois en fûts de chêne pour 60 % du volume et le reste en cuve inox, de belle robe rubis, au nez où dominent les fruits mûrs et le poivre, alliant charpente et rondeur en bouche, très bien élevé, un vin distingué et puissant à la fois. Sur la fraîcheur, le **Sauvignon Blanc 2018**, 90 % Sauvignon et 10 % Colombard, élevage 6 mois sur lies en fûts avec bâtonnage régulier, saura ravir vos papilles. »",
+      "# Guide Dussert-Gerber 2019 ❤️❤️❤️",
+      "« Nous avons bien goûté le **Blaye Côtes de Bordeaux Cuvée Prestige 2016**. Il est tout en bouche, de robe rouge rubis franc, aux notes subtiles d’épices (cannelle, poivre) et de fruits noirs bien mûrs. Joli **Blaye Côtes de Bordeaux Cuvée Tradition 2016**, superbe, tout en bouche, avec des notes caractéristiques de fruits noirs et d’épices, très bien élevé. Le **Blaye Côtes de Bordeaux blanc Cuvée Prestige 2017** est très séduisant, riche en bouquet, aux notes de fruits secs et de petites fleurs, avec des nuances de pêche fraîche en bouche, c’est un vin savoureux et charmeur. Et le **Bordeaux Blanc cuvée Sauvignon 2017**, de robe jaune clair, complexe avec ces notes de petits fruits secs et de tilleul, très abordable. »",
+      "# Guide Dussert-Gerber 2018 ❤️❤️❤️",
+      "« Le **Blaye Côtes de Bordeaux rouge Cuvée Prestige 2014**, fûts de chêne, de couleur profonde, complexe au nez comme en bouche (pruneau, épices), aux tanins très équilibrés, complexe et fin à la fois. Le **Blaye Côtes de Bordeaux blanc Cuvée Prestige 2015**, fûts de chêne, charnu, avec un nez de mûre et de sous-bois bien prononcé, corsé et souple à la fois, aux tanins très harmonieux, complet et dense. Le **Côtes de Bordeaux Rouge 2014**, riche en couleur, est un vin où se mêlent la griotte et l’humus, aux tanins soyeux, charnu, savoureux et de jolie charpente. Le **Bordeaux Blanc 2015** mêle rondeur et finesse, avec un nez séduisant où dominent les agrumes et les fruits secs. »",
+      "# Guide Dussert-Gerber 2017 ❤️❤️❤️",
+      "« Le **Blaye Côtes de Bordeaux rouge Cuvée Prestige 2014**, fûts de chêne, de couleur profonde, complexe au nez comme en bouche (pruneau, épices), aux tanins très équilibrés, complexe et fin à la fois. Le **Blaye Côtes de Bordeaux blanc Cuvée Prestige 2015**, fûts de chêne, charnu, avec un nez de mûre et de sous-bois bien prononcé, corsé et souple à la fois, aux tanins très harmonieux, complet et dense. Le **Côtes de Bordeaux Rouge 2014**, riche en couleur, est un vin où se mêlent la griotte et l’humus, aux tanins soyeux, charnu, savoureux et de jolie charpente. Le **Bordeaux Blanc 2015** mêle rondeur et finesse, avec un nez séduisant où dominent les agrumes et les fruits secs. »",
+      "# Guide Dussert-Gerber 2016 ❤️❤️❤️",
+      "« Le **Blaye Côtes de Bordeaux rouge Cuvée Prestige 2012**, de couleur grenat, avec beaucoup de structure, tout en bouche, très équilibré, au nez de cerise et d’humus, de charpente très élégante. Goûtez aussi le **Blaye Côtes de Bordeaux blanc Cuvée Prestige 2014**, floral et rond, d’une très jolie persistance aromatique, de bouche ample et finement parfumée. »",
+      "# Guide Dussert-Gerber 2015 ❤️❤️",
+      "« Le **Blaye Côtes de Bordeaux rouge Cuvée Prestige 2011**, corsé, sent la fraise et l’humus, velouté, parfumé, de belle matière, de belle robe soutenue, aux tanins soyeux, très harmonieux. Le **Blaye Côtes de Bordeaux blanc 2013**, élevé également en fûts de chêne, est de robe claire et brillante, un joli vin au nez de petits fruits frais et de fleurs, rond et persistant. »",
+      "# Guide Dussert-Gerber 2014",
+      "« Goûtez le **Blaye Côtes de Bordeaux rouge Cuvée Prestige 2010**, avec de la matière, de belle couleur soutenue, au nez où dominent les baies rouges et la mûre, d’une jolie finale. Le **Blaye Côtes de Bordeaux blanc Prestige 2012**, élevé également en fûts de chêne, à dominante de fleurs blanches et de noisette, très fruité, très équilibré, harmonieux en finale. »",
+      "# Guide Dussert-Gerber 2013",
+      "Classé parmi les **Lauréats du top des vignerons 2013** : « Les coups de cœur de l’année, ils élèvent des vins typés, qui atteignent bien souvent le haut de leur classement respectif. Du solide, qui peuvent (et doivent, logiquement) “monter” en Satisfecits. »",
+      "« Une histoire de passion familiale pour ce domaine de 50 ha, où trois générations travaillent ensemble. Chacun apportant son savoir-faire et son amour du métier de vigneron, alliant tradition et modernité.",
+      "Ils élèvent ce **Blaye Côtes de Bordeaux Cuvée Prestige 2009**, vinification en cuves thermorégulées, élevage en fûts neufs pour moitié et 12 mois en fûts d’un vin pour l’autre partie, médaille d’argent au Challenge International du Vin 2011, alliant rondeur et charpente, de bouche concentrée aux arômes de griotte confite et de sous-bois, avec des tanins ronds.",
+      "La **Cuvée Tradition 2009**, tri rigoureux de la vendange, vinification traditionnelle en cuves inox, élevage 18 mois en barriques de 2 à 5 ans, est un vin équilibré, aux tanins savoureux, de bouche classique, de charpente soutenue.",
+      "Tout en nuances, le **Blaye Côtes de Bordeaux blanc Cuvée Prestige 2011**, 90 % Sauvignon et 10 % Colombard, vinification en fûts de chêne neufs et élevage sur lies fines avec bâtonnage régulier, est d’une belle élégance, au nez de fleurs et d’épices, très harmonieux et suave en bouche, tandis que le **Bordeaux Blanc sec Sauvignon 2011**, plus frais, est à prévoir sur des crevettes. Pas de quoi hésiter ! »"
+    ]
   },
   {
     "titre": "Guide Gilbert & Gaillard",
     "desc": "2018 guide: 3 hearts for the red Cuvée Prestige 2014, Blaye Côtes de Bordeaux, aged in oak barrels.",
-    "image_link": "pictures/revues-de-presse-13.jpg"
+    "image_link": "pictures/revues-de-presse-13.jpg",
+    "contenu": [
+      "# Guide Gilbert & Gaillard 2018",
+      "**❤️❤️❤️ Blaye Côtes de Bordeaux Red Cuvée Prestige 2014**",
+      "« Fût de chêne, de couleur profonde, complexe au nez comme en bouche (pruneau, épices), aux tanins très équilibrés, complexe et fin à la fois. Nez de mûre et de sous-bois bien prononcé, corsé et souple à la fois, aux tanins très harmonieux, complet et dense. »",
+      "85-89/100 : « Vins de très bon niveau, dont nous avons apprécié la typicité et la personnalité. »",
+      "**Cuvée Prestige Red 2015: 83/100**",
+      "« Belle robe grenat intense. Nez assez épanoui dominé par un bois peu élégant, prune, cassis, touche de moka au fond. Au début de bouche, l’élevage est plus harmonieux, on apprécie le velouté, l’ampleur, la personnalité de ce vin corsé. Finale végétale. »",
+      "**Cuvée Prestige White 2016: 86/100**",
+      "« Robe jaune paille clair. Nez séduisant associant agrumes mûrs, mangue, pêche, note vanillée. Bouche ronde, riche, gourmande, boisé de qualité encore un peu dissocié, de style moderne, on l’ouvrira à table sur une viande blanche mijotée aux herbes. »",
+      "# Gerbelle and Maurange: Wine Bargains Guide 2015",
+      "**Cuvée Prestige 2011: 16/20**",
+      "« Voici une cuvée dévoilant une très belle matière, généreuse, avec un beau niveau de maturité et dotée d’un boisé de belle qualité. L’ensemble est charmeur et vieillira harmonieusement grâce, entre autres, à ses tanins de belle qualité et surtout très arrondis par son élevage. »",
+      "# Le Point: Bordeaux, the 2014 vintage",
+      "**Cuvée Prestige 2014: 14/20**",
+      "« Fruits noirs, charnu, tanins denses, bonne matière, élevage présent mais équilibré, style un peu opulent. »",
+      "# Gerbelle and Maurange: Guide to the Best Wines under €20 2013",
+      "**Cuvée Prestige Red 2009: 17/20**",
+      "« Cette cuvée incarne parfaitement ce que l’on définit comme un vin moderne. Sont réunis la concentration, un haut niveau de maturité (lié à de petits rendements à la vigne), une longue extraction donnant une structure imposante avec un élevage en barriques (neuves pour un tiers). Ambitieux mais délicieux ! »"
+    ]
   },
   {
     "titre": "Le Point",
     "desc": "2019 Prize, Jeunes Vignerons Indépendants, 2014 vintage: black fruit, fleshy, dense tannins, good substance.",
-    "image_link": "pictures/revues-de-presse-14.jpg"
+    "image_link": "pictures/revues-de-presse-14.jpg",
+    "contenu": [
+      "**2019 Prize – Le Point, Young Independent Winemakers**",
+      "2014 vintage: black fruit, fleshy, dense tannins, good substance, oak present but balanced, a slightly opulent style."
+    ],
+    "source": "https://www.gravesdardonneau.com/2021/01/01/le-point/"
   },
   {
     "titre": "Decanter · June 2019",
     "desc": "Prestige 2017: 90 points, €10, 100% Sauvignon Blanc.",
-    "image_link": "pictures/revues-de-presse-15.jpg"
+    "image_link": "pictures/revues-de-presse-15.jpg",
+    "contenu": [
+      "« **Domaine des Graves d’Ardonneau**",
+      "**Prestige 2017 – 90**",
+      "€10",
+      "100 % Sauvignon Blanc. Good focus and lift to the flavours. Citrus, apricot, white pear, touches of gunsmoke. Still appealingly soft and easy to drink, but with good character. Drink 2019-2023. Alc 12.5 % »"
+    ]
   },
   {
     "titre": "Decanter · December 2019",
     "desc": "Grand Vin, Blaye Côtes de Bordeaux 2016: 90 points.",
-    "image_link": "pictures/revues-de-presse-15.jpg"
+    "image_link": "pictures/revues-de-presse-15.jpg",
+    "contenu": [
+      "« **Domaine des Graves d’Ardonneau,**",
+      "**Grand Vin, Blaye Côtes de Bordeaux**",
+      "**2016 – 90**",
+      "Powerful dark ruby colour, not quite inky but getting there. Really like this, silky smooth with clear chocolate notes. Enjoyable, there is heat from the alcohol but it is sweet kirsch cherry and it works. Enjoyable and with personality. Drink 2020-2030. Alc 14 % »"
+    ]
+  },
+  {
+    "titre": "101 Bordeaux to discover",
+    "desc": "A deed dated 15 January 1763 attests to Christian Rey’s ancestors living in Saint-Mariens.",
+    "contenu": [
+      "Many winegrowing families claim a history of several decades or even centuries, but few can back it up with a document. Christian Rey can: a deed dated 15 January 1763 attests to the presence of his ancestors in Saint-Mariens."
+    ],
+    "source": "https://www.gravesdardonneau.com/2020/12/18/101-bordeaux-a-decouvrir/"
+  },
+  {
+    "titre": "Jacques Dupont · Guide to Bordeaux Wines",
+    "desc": "The estate featured in Jacques Dupont’s guide to Bordeaux wines.",
+    "contenu": [],
+    "source": "https://www.gravesdardonneau.com/2020/12/17/jacques-dupont-le-guide-des-vins-de-bordeaux/"
+  },
+  {
+    "titre": "The Great Ranking of Bordeaux Wines",
+    "desc": "The estate featured in “The Great Ranking of Bordeaux Wines”.",
+    "contenu": [],
+    "source": "https://www.gravesdardonneau.com/2020/12/15/the-great-ranking-of-bordeaux-wines/"
+  },
+  {
+    "titre": "De Grote Hamersma",
+    "desc": "Grade 8.5: “Puur, frivool, dartelend en sappig als een jong blaadje.”",
+    "contenu": [
+      "**De Grote Hamersma – Rapportcijfer 8,5**",
+      "« Puur, frivool, dartelend en sappig als een jong blaadje. Grassprietjes, doperwtjes, rijpe appel, go zegt de mango gepassioneerde passievrucht. Feestje. »"
+    ]
+  },
+  {
+    "titre": "Nicolaas Klei · Elsevier Weekblad",
+    "desc": "“De 60 beste wijnen van 2020”: Light white under 10 euros.",
+    "contenu": [
+      "**De 60 beste wijnen van 2020 – Licht wit onder de 10 euro**",
+      "« Witte Bordeaux die geschikt is voor consumptie, is gemeenlijk ernstig prijzig. Niet deze. De frisse voorjaarsgeur van sauvignon, dankzij 10 procent rijping op hout verrijkt met het ingetogen bouquet van oud geld. »"
+    ]
+  },
+  {
+    "titre": "Perswijn",
+    "desc": "The estate featured in the Dutch magazine Perswijn.",
+    "contenu": [],
+    "source": "https://www.gravesdardonneau.com/2020/12/06/perswijn/"
   }
 ]
