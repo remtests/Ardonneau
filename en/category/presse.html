@@ -46,7 +46,6 @@
   .pop-corps li::before{content:"";position:absolute;left:0;top:1.05em;width:5px;height:5px;background:var(--texte);transform:rotate(45deg)}
   .pop-corps strong{color:var(--texte);font-weight:500}
   .pop-corps img{display:block;max-width:100%;height:auto;margin:1.2rem 0}
-  .pop-source{display:inline-block;margin-top:1.8rem;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid rgba(245,207,74,.45);padding-bottom:3px}
   @keyframes popFond{from{opacity:0}to{opacity:1}}
   @keyframes popBoite{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){.pop-fond,.pop-boite{animation:none}}
@@ -109,12 +108,12 @@
 
 <!-- ===== ARTICLES DE PRESSE : générés à partir de presse.en.json (à la racine du dépôt) =====
      Pour en ajouter un, copiez un bloc { ... } dans presse.json ET dans presse.en.json (même ordre), séparés par une virgule.
-       "titre", "desc", "image_link", "contenu", "images", "source", "lien" : voir le commentaire de category/presse.html -->
+       "titre", "desc", "image_link", "contenu", "images" : voir le commentaire de category/presse.html -->
 <script>
   // construit la liste à partir de presse.en.json et gère la fenêtre (popup) de chaque article
   (async function(){
     const ROOT=document.body.dataset.root||'../../';
-    const T={plus:"Read more",fermer:"Close",source:"See the original article",indispo:"Content temporarily unavailable."};
+    const T={plus:"Read more",fermer:"Close",indispo:"Content temporarily unavailable."};
     const conteneur=document.getElementById('liste');
     let liste=[];
     try{const r=await fetch(ROOT+'presse.en.json');if(!r.ok)throw new Error(r.status);liste=await r.json()}
@@ -145,8 +144,6 @@
       const blocs=(a.contenu&&a.contenu.length)?a.contenu:(a.desc?[a.desc]:[]);
       rendu(blocs,corps);
       (a.images||[]).forEach(s=>{const i=el('img');i.src=ROOT+s;i.alt=a.titre;i.loading='lazy';corps.append(i)});
-      const lien=a.source||a.lien;
-      if(lien){const l=el('a','pop-source',T.source);l.href=lien;l.target='_blank';l.rel='noopener';corps.append(l)}
       boite.scrollTop=0;pop.hidden=false;document.body.classList.add('pop-ouvert');x.focus();
     };
     const fermer=()=>{if(pop.hidden)return;pop.hidden=true;document.body.classList.remove('pop-ouvert');if(ouvreur)ouvreur.focus()};
