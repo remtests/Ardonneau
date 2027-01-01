@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="https://remtests.github.io/Ardonneau/">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="pictures/logo.png">
+<title>Page introuvable · Domaine des Graves d'Ardonneau</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Jost:wght@300;400;500;600;700&family=Tangerine:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="category/category.css">
+<style>
+  .hero.court{height:42svh;min-height:320px}
+  .perdu{max-width:640px;margin:0 auto;padding:clamp(4rem,9vw,8rem) 1.5rem;text-align:center}
+  .perdu p{margin-bottom:2rem}
+  .perdu .liens{display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:center;margin-bottom:2.4rem}
+</style>
+</head>
+<body>
+
+<header id="haut">
+  <a class="marque" href="index.html"><img src="pictures/logo.png" alt="Graves d'Ardonneau"></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav aria-label="Navigation principale">
+    <ul>
+      <li><a href="index.html">ACCUEIL</a></li>
+      <li><a href="category/histoire.html">HISTOIRE</a></li>
+      <li><a href="category/vignoble.html">VIGNOBLE</a></li>
+      <li><a href="category/vinification.html">VINIFICATION</a></li>
+      <li><a href="category/vins.html">VINS</a></li>
+      <li><a href="category/contact.html">CONTACT</a></li>
+      <li><a href="category/presse.html">PRESSE</a></li>
+      <li><a href="category/newsletter.html">NEWSLETTER</a></li>
+      <li><a href="category/galerie.html">GALERIE</a></li>
+      <li class="lang"><a href="en/index.html" hreflang="en" lang="en" aria-label="English"><img src="pictures/flags/gb.png" alt="English" width="30" height="20"></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="hero court" id="accueil">
+    <div class="hero-fond"></div>
+    <h1>Page introuvable</h1>
+    <p>Erreur 404</p>
+  </div>
+
+  <section class="perdu">
+    <p>La page que vous cherchez n'existe pas ou a été déplacée.</p>
+    <div class="liens">
+      <a class="bouton" href="index.html">Accueil<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <a class="bouton" href="category/vins.html">Nos vins<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <a class="bouton" href="category/contact.html">Contact<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </div>
+    <p lang="en">Page not found. <a href="en/index.html">Back to the English site</a>.</p>
+  </section>
+</main>
+
+<footer id="contact">
+  <a class="marque" href="index.html"><img src="pictures/logo.png" alt="Graves d'Ardonneau"></a>
+  <div class="infos">
+    <div>
+      <h3>BOUTIQUE</h3>
+      <p>Lundi – vendredi : 8h30–12h30 / 14h30–19h<br>Samedi : 9h–12h30 / 14h30–18h<br>Fermé le dimanche</p>
+    </div>
+    <div>
+      <h3>DOMAINE</h3>
+      <p>Ardonneau, 33620 Saint-Mariens<br>05 57 68 66 98 · 06 18 79 10 24<br>contact@gravesdardonneau.com</p>
+    </div>
+  </div>
+  <p class="legal">L'abus d'alcool est dangereux pour la santé, à consommer avec modération. La vente d'alcool aux mineurs est interdite.<br>© Domaine des Graves d'Ardonneau · <a href="category/mentions-legales.html">Mentions Légales</a></p>
+</footer>
+
+<script>
+  const entete=document.getElementById('haut');
+  addEventListener('scroll',()=>entete.classList.toggle('fond',scrollY>60),{passive:true});
+  const burger=document.querySelector('.burger');
+  const bascule=o=>{document.body.classList.toggle('menu-ouvert',o);burger.setAttribute('aria-expanded',o)};
+  burger.addEventListener('click',()=>bascule(!document.body.classList.contains('menu-ouvert')));
+  document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>bascule(false)));
+</script>
+</body>
+</html>
