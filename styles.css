@@ -4,8 +4,6 @@
    Les règles qui ne concernent qu'UNE page restent dans le <style> de cette page.
    Ordre de chargement : styles.css, puis category.css (pages du dossier category/), puis le <style> de la page.
    ===================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Imperial+Script&family=Jost:wght@300;400;500;600;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap');
 
 /* ===== CHARTE : couleurs, polices, réglages ===== */
 :root {
@@ -279,3 +277,7 @@ nav .lang a::after { display: none; }
 nav .lang img { height: .6rem; max-height: .6rem; width: auto; display: block; border-radius: 1px; transition: opacity .3s var(--fluide); } /* <- taille du drapeau */
 nav .lang a:hover img { opacity: .7; }
 @media (max-width: 900px) { nav .lang img { height: .8rem; max-height: .8rem; } }
+
+
+/* texte lisible par les moteurs de recherche et les lecteurs d'écran, invisible à l'écran */
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
