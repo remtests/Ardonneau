@@ -28,8 +28,8 @@
 <link rel="stylesheet" href="../../category/category.css">
 <style>
   .hero-fond{background-image:url('../../pictures/presse-hero.jpg')}
-  .hero-fond{--voile-haut:.42;--voile-bas:.55}
-  .hero p{text-shadow:0 2px 8px rgba(0,16,38,.95)}
+  .hero-fond::after{display:none}
+  .hero h1,.hero p{text-shadow:0 1px 3px rgba(0,16,38,.95),0 0 18px rgba(0,16,38,.85)}
   /* ===== LISTE DE PRESSE ===== */
   .presse{max-width:900px;margin:0 auto;padding:clamp(4rem,9vw,8rem) 1.5rem}
   .article{display:grid;grid-template-columns:150px 1fr;gap:1.2rem 2.5rem;align-items:center;padding:2.2rem 1rem;border-top:1px solid rgba(245,207,74,.25);background:linear-gradient(90deg, rgba(255,255,255,.02), rgba(255,255,255,.015));transition:transform .4s var(--fluide),border-color .4s var(--fluide),background .4s var(--fluide)}
